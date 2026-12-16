@@ -1,0 +1,29 @@
+{
+  "suite_sha256": "4ab4a9935f66a3b65440b8ae56c6950785513f6d1c7be29cc3030f01af5d8a34",
+  "results": [
+    {
+      "id": "A-capital",
+      "answer": "",
+      "quotes": {},
+      "tokens": null,
+      "seconds": null,
+      "model_calls": null
+    },
+    {
+      "id": "B-river",
+      "answer": "",
+      "quotes": {},
+      "tokens": null,
+      "seconds": null,
+      "model_calls": null
+    },
+    {
+      "id": "C-broken",
+      "answer": "",
+      "quotes": {},
+      "tokens": null,
+      "seconds": null,
+      "model_calls": null
+    }
+  ]
+}

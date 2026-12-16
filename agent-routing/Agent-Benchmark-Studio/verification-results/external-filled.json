@@ -1,0 +1,33 @@
+{
+  "suite_sha256": "4ab4a9935f66a3b65440b8ae56c6950785513f6d1c7be29cc3030f01af5d8a34",
+  "results": [
+    {
+      "id": "A-capital",
+      "answer": "Paris",
+      "quotes": {
+        "d1": "Its capital is Paris, which sits on the Seine."
+      },
+      "tokens": 300,
+      "seconds": 1.2,
+      "model_calls": 1
+    },
+    {
+      "id": "B-river",
+      "answer": "Seine",
+      "quotes": {
+        "d1": "The Seine river flows through the capital city of France."
+      },
+      "tokens": 280,
+      "seconds": 1.1,
+      "model_calls": 1
+    },
+    {
+      "id": "C-broken",
+      "answer": "3 million",
+      "quotes": {},
+      "tokens": 260,
+      "seconds": 1.0,
+      "model_calls": 1
+    }
+  ]
+}

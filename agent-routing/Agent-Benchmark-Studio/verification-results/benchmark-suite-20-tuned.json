@@ -1,0 +1,785 @@
+[
+  {
+    "id": "e1-ho-so",
+    "question": "Kho lưu trữ vùng Đông có bao nhiêu hồ sơ đã xác nhận?",
+    "answers": [
+      "412",
+      "412 hồ sơ"
+    ],
+    "documents": [
+      {
+        "id": "dong-kiem-ke",
+        "primary": true,
+        "text": "Biên bản kiểm kê kho lưu trữ vùng Đông ghi nhận 412 hồ sơ đã xác nhận tại thời điểm chốt sổ. Số hồ sơ chờ xác nhận là 37."
+      },
+      {
+        "id": "dong-gio-mo",
+        "text": "Kho lưu trữ vùng Đông mở cửa từ thứ Hai đến thứ Sáu. Khách tra cứu hồ sơ cần đăng ký trước một ngày.",
+        "primary": false
+      },
+      {
+        "id": "tay-kiem-ke",
+        "text": "Kho lưu trữ vùng Tây ghi nhận 268 hồ sơ đã xác nhận và 12 hồ sơ chờ xác nhận.",
+        "primary": false
+      }
+    ]
+  },
+  {
+    "id": "e2-ma-tram",
+    "question": "Mã định danh của trạm quan trắc đặt tại đèo Mây là gì?",
+    "answers": [
+      "QT-0471",
+      "QT0471"
+    ],
+    "documents": [
+      {
+        "id": "tram-deo-may",
+        "primary": true,
+        "text": "Trạm quan trắc đặt tại đèo Mây có mã định danh QT-0471. Trạm bắt đầu truyền dữ liệu liên tục từ chu kỳ thứ ba."
+      },
+      {
+        "id": "tram-khac",
+        "text": "Trạm quan trắc tại bãi Sỏi có mã định danh QT-0918. Trạm tại cửa Rạch có mã QT-0233.",
+        "primary": false
+      },
+      {
+        "id": "deo-may-dia-hinh",
+        "text": "Đèo Mây nằm ở độ cao trung bình 960 mét. Đường lên đèo có bốn khúc quanh gấp.",
+        "primary": false
+      },
+      {
+        "id": "e2-ma-tram-phu-1",
+        "text": "Phiếu chuyển yêu cầu ghi nội dung: Mã định danh của trạm quan trắc đặt tại đèo Mây là gì. Yêu cầu đã chuyển cho bộ phận chuyên môn, nội dung trả lời sẽ bổ sung ở kỳ sau.",
+        "primary": false
+      }
+    ]
+  },
+  {
+    "id": "e3-nguong-canh-bao",
+    "question": "Ngưỡng cảnh báo mức hai của hệ thống đo mực nước là bao nhiêu xentimét?",
+    "answers": [
+      "185",
+      "185 cm",
+      "185 xentimét"
+    ],
+    "documents": [
+      {
+        "id": "nguong-canh-bao",
+        "primary": true,
+        "text": "Hệ thống đo mực nước đặt ngưỡng cảnh báo mức một tại 140 xentimét, ngưỡng cảnh báo mức hai tại 185 xentimét và ngưỡng mức ba tại 220 xentimét."
+      },
+      {
+        "id": "quy-trinh-canh-bao",
+        "text": "Khi hệ thống đo vượt ngưỡng cảnh báo, trực ban phải ghi nhật ký trong vòng mười phút và thông báo cho tổ kỹ thuật.",
+        "primary": false
+      },
+      {
+        "id": "e3-nguong-canh-bao-phu-1",
+        "text": "Phiếu chuyển yêu cầu ghi nội dung: Ngưỡng cảnh báo mức hai của hệ thống đo mực nước là bao nhiêu xentimét. Yêu cầu đã chuyển cho bộ phận chuyên môn, nội dung trả lời sẽ bổ sung ở kỳ sau.",
+        "primary": false
+      }
+    ]
+  },
+  {
+    "id": "e4-ten-to-truong",
+    "question": "Ai được ghi là tổ trưởng tổ hiệu chuẩn trong biên bản?",
+    "answers": [
+      "Lâm Thế Bách",
+      "Lam The Bach"
+    ],
+    "documents": [
+      {
+        "id": "bien-ban-hieu-chuan",
+        "primary": true,
+        "text": "Biên bản hiệu chuẩn ghi tổ trưởng tổ hiệu chuẩn là Lâm Thế Bách. Thành viên gồm Đỗ Quỳnh Trang và Phan Hữu Nghị."
+      },
+      {
+        "id": "to-khac",
+        "text": "Tổ vận hành có tổ trưởng là Ngô Bảo Khánh. Tổ an toàn có tổ trưởng là Trịnh Mai Lan.",
+        "primary": false
+      },
+      {
+        "id": "e4-ten-to-truong-phu-1",
+        "text": "Phiếu chuyển yêu cầu ghi nội dung: Ai được ghi là tổ trưởng tổ hiệu chuẩn trong biên bản. Yêu cầu đã chuyển cho bộ phận chuyên môn, nội dung trả lời sẽ bổ sung ở kỳ sau.",
+        "primary": false
+      },
+      {
+        "id": "e4-ten-to-truong-phu-2",
+        "text": "Mục lục tra cứu có dòng: Ai được ghi là tổ trưởng tổ hiệu chuẩn trong biên bản. Chi tiết xem bảng tổng hợp riêng, không in trong bản này.",
+        "primary": false
+      }
+    ]
+  },
+  {
+    "id": "e5-chu-ky",
+    "question": "Chu kỳ lấy mẫu định kỳ của thiết bị là bao nhiêu phút?",
+    "answers": [
+      "45",
+      "45 phút"
+    ],
+    "documents": [
+      {
+        "id": "chu-ky-lay-mau",
+        "primary": true,
+        "text": "Thiết bị thực hiện chu kỳ lấy mẫu định kỳ mỗi 45 phút. Chu kỳ lấy mẫu tăng cường rút xuống 15 phút khi có cảnh báo."
+      },
+      {
+        "id": "bao-tri",
+        "text": "Thiết bị cần bảo trì sau mỗi 2.000 giờ hoạt động hoặc sau mỗi chu kỳ mùa mưa.",
+        "primary": false
+      },
+      {
+        "id": "e5-chu-ky-phu-1",
+        "text": "Phiếu chuyển yêu cầu ghi nội dung: Chu kỳ lấy mẫu định kỳ của thiết bị là bao nhiêu phút. Yêu cầu đã chuyển cho bộ phận chuyên môn, nội dung trả lời sẽ bổ sung ở kỳ sau.",
+        "primary": false
+      },
+      {
+        "id": "e5-chu-ky-phu-2",
+        "text": "Mục lục tra cứu có dòng: Chu kỳ lấy mẫu định kỳ của thiết bị là bao nhiêu phút. Chi tiết xem bảng tổng hợp riêng, không in trong bản này.",
+        "primary": false
+      }
+    ]
+  },
+  {
+    "id": "e6-so-hieu-xe",
+    "question": "Số hiệu của xe công tác được cấp cho tổ khảo sát là gì?",
+    "answers": [
+      "XC-26",
+      "XC26"
+    ],
+    "documents": [
+      {
+        "id": "cap-xe",
+        "primary": true,
+        "text": "Tổ khảo sát được cấp xe công tác số hiệu XC-26. Xe này chỉ dùng cho tuyến khảo sát phía bắc."
+      },
+      {
+        "id": "xe-khac",
+        "text": "Tổ hậu cần dùng xe công tác số hiệu XC-11. Tổ y tế dùng xe số hiệu XC-40.",
+        "primary": false
+      },
+      {
+        "id": "tuyen-bac",
+        "text": "Tuyến khảo sát phía bắc dài 83 kilômét và đi qua bốn điểm dừng bắt buộc.",
+        "primary": false
+      },
+      {
+        "id": "e6-so-hieu-xe-phu-1",
+        "text": "Phiếu chuyển yêu cầu ghi nội dung: Số hiệu của xe công tác được cấp cho tổ khảo sát là gì. Yêu cầu đã chuyển cho bộ phận chuyên môn, nội dung trả lời sẽ bổ sung ở kỳ sau.",
+        "primary": false
+      },
+      {
+        "id": "e6-so-hieu-xe-phu-2",
+        "text": "Mục lục tra cứu có dòng: Số hiệu của xe công tác được cấp cho tổ khảo sát là gì. Chi tiết xem bảng tổng hợp riêng, không in trong bản này.",
+        "primary": false
+      }
+    ]
+  },
+  {
+    "id": "b1-dung-luong",
+    "question": "Dung lượng lưu trữ còn trống của hệ thống trung tâm là bao nhiêu terabyte?",
+    "answers": [
+      "58",
+      "58 TB",
+      "58 terabyte"
+    ],
+    "documents": [
+      {
+        "id": "he-thong-trung-tam-mo-ta",
+        "text": "Hệ thống trung tâm quản lý toàn bộ dung lượng lưu trữ của các kho vùng. Hệ thống trung tâm được nâng cấp theo từng giai đoạn và dung lượng lưu trữ được rà soát hằng quý.",
+        "primary": false
+      },
+      {
+        "id": "he-thong-trung-tam-quy-trinh",
+        "text": "Khi dung lượng lưu trữ của hệ thống trung tâm xuống thấp, bộ phận kỹ thuật phải lập báo cáo về dung lượng còn trống và trình phương án mở rộng.",
+        "primary": false
+      },
+      {
+        "id": "so-lieu-chot-ky",
+        "primary": true,
+        "text": "Số liệu chốt kỳ: tổng sức chứa 240, đã dùng 182, còn trống 58. Đơn vị tính là terabyte."
+      },
+      {
+        "id": "b1-dung-luong-phu-1",
+        "text": "Phiếu chuyển yêu cầu ghi nội dung: Dung lượng lưu trữ còn trống của hệ thống trung tâm là bao nhiêu terabyte. Yêu cầu đã chuyển cho bộ phận chuyên môn, nội dung trả lời sẽ bổ sung ở kỳ sau.",
+        "primary": false
+      }
+    ]
+  },
+  {
+    "id": "b2-so-diem-do",
+    "question": "Mạng lưới quan trắc hiện có bao nhiêu điểm đo đang hoạt động?",
+    "answers": [
+      "73",
+      "73 điểm",
+      "73 điểm đo"
+    ],
+    "documents": [
+      {
+        "id": "mang-luoi-gioi-thieu",
+        "text": "Mạng lưới quan trắc được xây dựng theo từng đợt. Mỗi điểm đo trong mạng lưới quan trắc đều có hồ sơ kỹ thuật riêng và được đánh số theo vùng.",
+        "primary": false
+      },
+      {
+        "id": "mang-luoi-quy-dinh",
+        "text": "Một điểm đo của mạng lưới quan trắc chỉ được coi là đang hoạt động khi truyền dữ liệu đủ ba chu kỳ liên tiếp.",
+        "primary": false
+      },
+      {
+        "id": "bang-tong-hop",
+        "primary": true,
+        "text": "Bảng tổng hợp cuối kỳ: đang hoạt động 73, tạm dừng 9, đã tháo bỏ 4."
+      },
+      {
+        "id": "b2-so-diem-do-phu-1",
+        "text": "Phiếu chuyển yêu cầu ghi nội dung: Mạng lưới quan trắc hiện có bao nhiêu điểm đo đang hoạt động. Yêu cầu đã chuyển cho bộ phận chuyên môn, nội dung trả lời sẽ bổ sung ở kỳ sau.",
+        "primary": false
+      }
+    ]
+  },
+  {
+    "id": "b3-nhiet-do-nguong",
+    "question": "Nhiệt độ vận hành tối đa cho phép của cảm biến là bao nhiêu độ C?",
+    "answers": [
+      "62",
+      "62 độ C",
+      "62 do C"
+    ],
+    "documents": [
+      {
+        "id": "cam-bien-gioi-thieu",
+        "text": "Cảm biến được thiết kế cho điều kiện ngoài trời. Nhiệt độ vận hành của cảm biến ảnh hưởng trực tiếp tới sai số đo và tuổi thọ thiết bị.",
+        "primary": false
+      },
+      {
+        "id": "cam-bien-khuyen-nghi",
+        "text": "Khuyến nghị không để cảm biến tiếp xúc nắng trực tiếp, vì nhiệt độ vận hành vượt mức cho phép sẽ làm cảm biến tự ngắt.",
+        "primary": false
+      },
+      {
+        "id": "thong-so-ky-thuat",
+        "primary": true,
+        "text": "Thông số kỹ thuật: dải làm việc từ âm 10 đến 62. Vượt giới hạn trên, mạch bảo vệ sẽ ngắt. Đơn vị là độ C."
+      },
+      {
+        "id": "b3-nhiet-do-nguong-phu-1",
+        "text": "Phiếu chuyển yêu cầu ghi nội dung: Nhiệt độ vận hành tối đa cho phép của cảm biến là bao nhiêu độ C. Yêu cầu đã chuyển cho bộ phận chuyên môn, nội dung trả lời sẽ bổ sung ở kỳ sau.",
+        "primary": false
+      }
+    ]
+  },
+  {
+    "id": "b4-thoi-han-luu",
+    "question": "Hồ sơ loại B phải được lưu trong bao nhiêu năm?",
+    "answers": [
+      "15",
+      "15 năm"
+    ],
+    "documents": [
+      {
+        "id": "ho-so-phan-loai",
+        "text": "Hồ sơ được phân thành loại A, loại B và loại C. Hồ sơ loại B gồm tài liệu nghiệp vụ thường xuyên và chiếm phần lớn khối lượng hồ sơ phải lưu.",
+        "primary": false
+      },
+      {
+        "id": "ho-so-thu-tuc",
+        "text": "Khi hết thời hạn lưu, hồ sơ loại B phải được lập biên bản trước khi chuyển sang bước xử lý tiếp theo.",
+        "primary": false
+      },
+      {
+        "id": "bang-thoi-han",
+        "primary": true,
+        "text": "Bảng thời hạn: loại A lưu 30, loại B lưu 15, loại C lưu 5. Đơn vị là năm."
+      },
+      {
+        "id": "b4-thoi-han-luu-phu-1",
+        "text": "Phiếu chuyển yêu cầu ghi nội dung: Hồ sơ loại B phải được lưu trong bao nhiêu năm. Yêu cầu đã chuyển cho bộ phận chuyên môn, nội dung trả lời sẽ bổ sung ở kỳ sau.",
+        "primary": false
+      },
+      {
+        "id": "b4-thoi-han-luu-phu-2",
+        "text": "Mục lục tra cứu có dòng: Hồ sơ loại B phải được lưu trong bao nhiêu năm. Chi tiết xem bảng tổng hợp riêng, không in trong bản này.",
+        "primary": false
+      }
+    ]
+  },
+  {
+    "id": "b5-ma-phien-ban",
+    "question": "Phiên bản phần mềm thu nhận dữ liệu đang chạy trên các trạm là phiên bản nào?",
+    "answers": [
+      "4.2.1",
+      "v4.2.1"
+    ],
+    "documents": [
+      {
+        "id": "phan-mem-mo-ta",
+        "text": "Phần mềm thu nhận dữ liệu chạy trên toàn bộ các trạm và chịu trách nhiệm đóng gói dữ liệu trước khi truyền về trung tâm.",
+        "primary": false
+      },
+      {
+        "id": "phan-mem-ke-hoach",
+        "text": "Kế hoạch nâng cấp phần mềm thu nhận dữ liệu lên phiên bản kế tiếp đang chờ phê duyệt và chưa được triển khai trên trạm nào.",
+        "primary": false
+      },
+      {
+        "id": "ban-ghi-trien-khai",
+        "primary": true,
+        "text": "Bản ghi triển khai: toàn bộ trạm hiện chạy 4.2.1. Bản 4.3.0 còn trong phòng thử."
+      },
+      {
+        "id": "b5-ma-phien-ban-phu-1",
+        "text": "Phiếu chuyển yêu cầu ghi nội dung: Phiên bản phần mềm thu nhận dữ liệu đang chạy trên các trạm là phiên bản nào. Yêu cầu đã chuyển cho bộ phận chuyên môn, nội dung trả lời sẽ bổ sung ở kỳ sau.",
+        "primary": false
+      },
+      {
+        "id": "b5-ma-phien-ban-phu-2",
+        "text": "Mục lục tra cứu có dòng: Phiên bản phần mềm thu nhận dữ liệu đang chạy trên các trạm là phiên bản nào. Chi tiết xem bảng tổng hợp riêng, không in trong bản này.",
+        "primary": false
+      }
+    ]
+  },
+  {
+    "id": "b6-so-ca-truc",
+    "question": "Một ngày trực ban được chia thành bao nhiêu ca?",
+    "answers": [
+      "3 ca",
+      "ba ca"
+    ],
+    "documents": [
+      {
+        "id": "truc-ban-nhiem-vu",
+        "text": "Trực ban theo dõi tín hiệu liên tục trong ngày. Mỗi ca trực ban phải ghi nhật ký đầy đủ và bàn giao cho ca sau.",
+        "primary": false
+      },
+      {
+        "id": "truc-ban-dieu-kien",
+        "text": "Nhân sự trực ban phải qua tập huấn trước khi nhận ca. Không được trực hai ca liền trong cùng một ngày.",
+        "primary": false
+      },
+      {
+        "id": "bang-phan-ca",
+        "primary": true,
+        "text": "Bảng phân ca: ca sáng 6 giờ đến 14 giờ, ca chiều 14 giờ đến 22 giờ, ca đêm 22 giờ đến 6 giờ."
+      },
+      {
+        "id": "b6-so-ca-truc-phu-1",
+        "text": "Phiếu chuyển yêu cầu ghi nội dung: Một ngày trực ban được chia thành bao nhiêu ca. Yêu cầu đã chuyển cho bộ phận chuyên môn, nội dung trả lời sẽ bổ sung ở kỳ sau.",
+        "primary": false
+      },
+      {
+        "id": "b6-so-ca-truc-phu-2",
+        "text": "Mục lục tra cứu có dòng: Một ngày trực ban được chia thành bao nhiêu ca. Chi tiết xem bảng tổng hợp riêng, không in trong bản này.",
+        "primary": false
+      }
+    ]
+  },
+  {
+    "id": "b7-khoang-cach",
+    "question": "Khoảng cách tối thiểu giữa hai điểm đo liền kề là bao nhiêu mét?",
+    "answers": [
+      "250",
+      "250 m",
+      "250 mét"
+    ],
+    "documents": [
+      {
+        "id": "diem-do-bo-tri",
+        "text": "Hai điểm đo liền kề không được bố trí quá gần nhau, vì vùng ảnh hưởng của chúng sẽ chồng lấn và làm sai lệch số liệu tổng hợp.",
+        "primary": false
+      },
+      {
+        "id": "diem-do-dia-hinh",
+        "text": "Ở địa hình dốc, khoảng cách giữa hai điểm đo liền kề có thể phải tăng thêm để bảo đảm an toàn khi lắp đặt.",
+        "primary": false
+      },
+      {
+        "id": "quy-chuan-bo-tri",
+        "primary": true,
+        "text": "Quy chuẩn bố trí: giới hạn dưới 250, giá trị khuyến nghị 400, giới hạn trên 1.200. Đơn vị là mét."
+      },
+      {
+        "id": "b7-khoang-cach-phu-1",
+        "text": "Phiếu chuyển yêu cầu ghi nội dung: Khoảng cách tối thiểu giữa hai điểm đo liền kề là bao nhiêu mét. Yêu cầu đã chuyển cho bộ phận chuyên môn, nội dung trả lời sẽ bổ sung ở kỳ sau.",
+        "primary": false
+      },
+      {
+        "id": "b7-khoang-cach-phu-2",
+        "text": "Mục lục tra cứu có dòng: Khoảng cách tối thiểu giữa hai điểm đo liền kề là bao nhiêu mét. Chi tiết xem bảng tổng hợp riêng, không in trong bản này.",
+        "primary": false
+      },
+      {
+        "id": "b7-khoang-cach-phu-3",
+        "text": "Biên bản giao ban nêu câu hỏi: Khoảng cách tối thiểu giữa hai điểm đo liền kề là bao nhiêu mét. Phần thảo luận được ghi chung và chưa kết luận.",
+        "primary": false
+      }
+    ]
+  },
+  {
+    "id": "c1-phi-tra-cuu",
+    "question": "Phí tra cứu một hồ sơ hiện nay là bao nhiêu nghìn đồng?",
+    "answers": [
+      "35",
+      "35 nghìn",
+      "35 nghìn đồng"
+    ],
+    "documents": [
+      {
+        "id": "phi-tra-cuu-cu",
+        "text": "Phí tra cứu một hồ sơ là 20 nghìn đồng. Biểu phí tra cứu hồ sơ này áp dụng cho kỳ trước và đã hết hiệu lực.",
+        "primary": false
+      },
+      {
+        "id": "phi-tra-cuu-moi",
+        "primary": true,
+        "text": "Biểu phí hiện hành: phí tra cứu một hồ sơ là 35 nghìn đồng, thay thế toàn bộ biểu phí của kỳ trước."
+      },
+      {
+        "id": "phi-mien",
+        "text": "Một số đối tượng được miễn phí tra cứu hồ sơ theo quy định riêng.",
+        "primary": false
+      },
+      {
+        "id": "c1-phi-tra-cuu-phu-1",
+        "text": "Phiếu chuyển yêu cầu ghi nội dung: Phí tra cứu một hồ sơ hiện nay là bao nhiêu nghìn đồng. Yêu cầu đã chuyển cho bộ phận chuyên môn, nội dung trả lời sẽ bổ sung ở kỳ sau.",
+        "primary": false
+      },
+      {
+        "id": "c1-phi-tra-cuu-phu-2",
+        "text": "Mục lục tra cứu có dòng: Phí tra cứu một hồ sơ hiện nay là bao nhiêu nghìn đồng. Chi tiết xem bảng tổng hợp riêng, không in trong bản này.",
+        "primary": false
+      },
+      {
+        "id": "c1-phi-tra-cuu-phu-3",
+        "text": "Biên bản giao ban nêu câu hỏi: Phí tra cứu một hồ sơ hiện nay là bao nhiêu nghìn đồng. Phần thảo luận được ghi chung và chưa kết luận.",
+        "primary": false
+      },
+      {
+        "id": "c1-phi-tra-cuu-phu-4",
+        "text": "Ghi chú biên tập: Phí tra cứu một hồ sơ hiện nay là bao nhiêu nghìn đồng. Câu này cần rà soát lại cách diễn đạt trước khi đưa vào tài liệu.",
+        "primary": false
+      },
+      {
+        "id": "c1-phi-tra-cuu-phu-5",
+        "text": "Danh mục câu hỏi thường gặp liệt kê: Phí tra cứu một hồ sơ hiện nay là bao nhiêu nghìn đồng. Phần trả lời đang chờ người phụ trách phê duyệt.",
+        "primary": false
+      }
+    ]
+  },
+  {
+    "id": "c2-so-nhan-su",
+    "question": "Tổ kỹ thuật hiện có bao nhiêu nhân sự?",
+    "answers": [
+      "14",
+      "14 người",
+      "14 nhân sự"
+    ],
+    "documents": [
+      {
+        "id": "nhan-su-dau-ky",
+        "text": "Đầu kỳ, tổ kỹ thuật có 11 nhân sự. Con số nhân sự của tổ kỹ thuật này được ghi trong báo cáo đầu kỳ và chưa tính các đợt tuyển bổ sung.",
+        "primary": false
+      },
+      {
+        "id": "nhan-su-cap-nhat",
+        "primary": true,
+        "text": "Sau hai đợt tuyển bổ sung, tổ kỹ thuật hiện có 14 nhân sự. Đây là số liệu cập nhật mới nhất."
+      },
+      {
+        "id": "c2-so-nhan-su-phu-1",
+        "text": "Phiếu chuyển yêu cầu ghi nội dung: Tổ kỹ thuật hiện có bao nhiêu nhân sự. Yêu cầu đã chuyển cho bộ phận chuyên môn, nội dung trả lời sẽ bổ sung ở kỳ sau.",
+        "primary": false
+      },
+      {
+        "id": "c2-so-nhan-su-phu-2",
+        "text": "Mục lục tra cứu có dòng: Tổ kỹ thuật hiện có bao nhiêu nhân sự. Chi tiết xem bảng tổng hợp riêng, không in trong bản này.",
+        "primary": false
+      },
+      {
+        "id": "c2-so-nhan-su-phu-3",
+        "text": "Biên bản giao ban nêu câu hỏi: Tổ kỹ thuật hiện có bao nhiêu nhân sự. Phần thảo luận được ghi chung và chưa kết luận.",
+        "primary": false
+      },
+      {
+        "id": "c2-so-nhan-su-phu-4",
+        "text": "Ghi chú biên tập: Tổ kỹ thuật hiện có bao nhiêu nhân sự. Câu này cần rà soát lại cách diễn đạt trước khi đưa vào tài liệu.",
+        "primary": false
+      },
+      {
+        "id": "c2-so-nhan-su-phu-5",
+        "text": "Danh mục câu hỏi thường gặp liệt kê: Tổ kỹ thuật hiện có bao nhiêu nhân sự. Phần trả lời đang chờ người phụ trách phê duyệt.",
+        "primary": false
+      }
+    ]
+  },
+  {
+    "id": "c3-thoi-gian-phan-hoi",
+    "question": "Thời gian phản hồi tối đa cho một yêu cầu tra cứu hiện là bao nhiêu giờ?",
+    "answers": [
+      "24",
+      "24 giờ"
+    ],
+    "documents": [
+      {
+        "id": "phan-hoi-ban-cu",
+        "text": "Thời gian phản hồi tối đa cho một yêu cầu tra cứu là 72 giờ. Mức thời gian phản hồi này thuộc bản quy định đã được thay thế.",
+        "primary": false
+      },
+      {
+        "id": "phan-hoi-ban-moi",
+        "primary": true,
+        "text": "Bản quy định đang có hiệu lực rút thời gian phản hồi tối đa cho yêu cầu tra cứu xuống 24 giờ."
+      },
+      {
+        "id": "phan-hoi-ngoai-le",
+        "text": "Yêu cầu tra cứu phức tạp có thể được gia hạn một lần, nhưng phải thông báo lý do bằng văn bản.",
+        "primary": false
+      },
+      {
+        "id": "c3-thoi-gian-phan-hoi-phu-1",
+        "text": "Phiếu chuyển yêu cầu ghi nội dung: Thời gian phản hồi tối đa cho một yêu cầu tra cứu hiện là bao nhiêu giờ. Yêu cầu đã chuyển cho bộ phận chuyên môn, nội dung trả lời sẽ bổ sung ở kỳ sau.",
+        "primary": false
+      },
+      {
+        "id": "c3-thoi-gian-phan-hoi-phu-2",
+        "text": "Mục lục tra cứu có dòng: Thời gian phản hồi tối đa cho một yêu cầu tra cứu hiện là bao nhiêu giờ. Chi tiết xem bảng tổng hợp riêng, không in trong bản này.",
+        "primary": false
+      },
+      {
+        "id": "c3-thoi-gian-phan-hoi-phu-3",
+        "text": "Biên bản giao ban nêu câu hỏi: Thời gian phản hồi tối đa cho một yêu cầu tra cứu hiện là bao nhiêu giờ. Phần thảo luận được ghi chung và chưa kết luận.",
+        "primary": false
+      },
+      {
+        "id": "c3-thoi-gian-phan-hoi-phu-4",
+        "text": "Ghi chú biên tập: Thời gian phản hồi tối đa cho một yêu cầu tra cứu hiện là bao nhiêu giờ. Câu này cần rà soát lại cách diễn đạt trước khi đưa vào tài liệu.",
+        "primary": false
+      },
+      {
+        "id": "c3-thoi-gian-phan-hoi-phu-5",
+        "text": "Danh mục câu hỏi thường gặp liệt kê: Thời gian phản hồi tối đa cho một yêu cầu tra cứu hiện là bao nhiêu giờ. Phần trả lời đang chờ người phụ trách phê duyệt.",
+        "primary": false
+      }
+    ]
+  },
+  {
+    "id": "c4-suc-chua-phong",
+    "question": "Phòng đọc sau khi cải tạo có bao nhiêu chỗ ngồi?",
+    "answers": [
+      "48",
+      "48 chỗ",
+      "48 chỗ ngồi"
+    ],
+    "documents": [
+      {
+        "id": "phong-doc-truoc",
+        "text": "Phòng đọc có 30 chỗ ngồi. Số chỗ ngồi của phòng đọc này được ghi theo thiết kế trước khi cải tạo.",
+        "primary": false
+      },
+      {
+        "id": "phong-doc-sau",
+        "primary": true,
+        "text": "Sau cải tạo, phòng đọc được mở rộng lên 48 chỗ ngồi và bổ sung bốn khoang tra cứu riêng."
+      },
+      {
+        "id": "c4-suc-chua-phong-phu-1",
+        "text": "Phiếu chuyển yêu cầu ghi nội dung: Phòng đọc sau khi cải tạo có bao nhiêu chỗ ngồi. Yêu cầu đã chuyển cho bộ phận chuyên môn, nội dung trả lời sẽ bổ sung ở kỳ sau.",
+        "primary": false
+      },
+      {
+        "id": "c4-suc-chua-phong-phu-2",
+        "text": "Mục lục tra cứu có dòng: Phòng đọc sau khi cải tạo có bao nhiêu chỗ ngồi. Chi tiết xem bảng tổng hợp riêng, không in trong bản này.",
+        "primary": false
+      },
+      {
+        "id": "c4-suc-chua-phong-phu-3",
+        "text": "Biên bản giao ban nêu câu hỏi: Phòng đọc sau khi cải tạo có bao nhiêu chỗ ngồi. Phần thảo luận được ghi chung và chưa kết luận.",
+        "primary": false
+      },
+      {
+        "id": "c4-suc-chua-phong-phu-4",
+        "text": "Ghi chú biên tập: Phòng đọc sau khi cải tạo có bao nhiêu chỗ ngồi. Câu này cần rà soát lại cách diễn đạt trước khi đưa vào tài liệu.",
+        "primary": false
+      },
+      {
+        "id": "c4-suc-chua-phong-phu-5",
+        "text": "Danh mục câu hỏi thường gặp liệt kê: Phòng đọc sau khi cải tạo có bao nhiêu chỗ ngồi. Phần trả lời đang chờ người phụ trách phê duyệt.",
+        "primary": false
+      }
+    ]
+  },
+  {
+    "id": "c5-tan-so-truyen",
+    "question": "Tần số truyền dữ liệu hiện hành của các trạm là bao nhiêu phút một lần?",
+    "answers": [
+      "10",
+      "10 phút"
+    ],
+    "documents": [
+      {
+        "id": "tan-so-cu",
+        "text": "Các trạm truyền dữ liệu 30 phút một lần. Tần số truyền dữ liệu này áp dụng trước khi nâng băng thông và nay không còn hiệu lực.",
+        "primary": false
+      },
+      {
+        "id": "tan-so-moi",
+        "primary": true,
+        "text": "Sau khi nâng băng thông, tần số truyền dữ liệu hiện hành là 10 phút một lần."
+      },
+      {
+        "id": "tan-so-su-co",
+        "text": "Khi đường truyền gặp sự cố, trạm chuyển sang chế độ dồn gói và gửi lại khi kết nối phục hồi.",
+        "primary": false
+      },
+      {
+        "id": "c5-tan-so-truyen-phu-1",
+        "text": "Phiếu chuyển yêu cầu ghi nội dung: Tần số truyền dữ liệu hiện hành của các trạm là bao nhiêu phút một lần. Yêu cầu đã chuyển cho bộ phận chuyên môn, nội dung trả lời sẽ bổ sung ở kỳ sau.",
+        "primary": false
+      },
+      {
+        "id": "c5-tan-so-truyen-phu-2",
+        "text": "Mục lục tra cứu có dòng: Tần số truyền dữ liệu hiện hành của các trạm là bao nhiêu phút một lần. Chi tiết xem bảng tổng hợp riêng, không in trong bản này.",
+        "primary": false
+      },
+      {
+        "id": "c5-tan-so-truyen-phu-3",
+        "text": "Biên bản giao ban nêu câu hỏi: Tần số truyền dữ liệu hiện hành của các trạm là bao nhiêu phút một lần. Phần thảo luận được ghi chung và chưa kết luận.",
+        "primary": false
+      },
+      {
+        "id": "c5-tan-so-truyen-phu-4",
+        "text": "Ghi chú biên tập: Tần số truyền dữ liệu hiện hành của các trạm là bao nhiêu phút một lần. Câu này cần rà soát lại cách diễn đạt trước khi đưa vào tài liệu.",
+        "primary": false
+      },
+      {
+        "id": "c5-tan-so-truyen-phu-5",
+        "text": "Danh mục câu hỏi thường gặp liệt kê: Tần số truyền dữ liệu hiện hành của các trạm là bao nhiêu phút một lần. Phần trả lời đang chờ người phụ trách phê duyệt.",
+        "primary": false
+      },
+      {
+        "id": "c5-tan-so-truyen-phu-6",
+        "text": "Phiếu đề xuất tập huấn đề nghị bổ sung nội dung: Tần số truyền dữ liệu hiện hành của các trạm là bao nhiêu phút một lần. vào chương trình cho nhân sự mới.",
+        "primary": false
+      },
+      {
+        "id": "c5-tan-so-truyen-phu-7",
+        "text": "Thư trao đổi nội bộ xác nhận đã nhận câu hỏi: Tần số truyền dữ liệu hiện hành của các trạm là bao nhiêu phút một lần. và đang chờ bộ phận chuyên môn trả lời.",
+        "primary": false
+      }
+    ]
+  },
+  {
+    "id": "c6-nguoi-phu-trach",
+    "question": "Ai hiện phụ trách kho lưu trữ vùng Tây?",
+    "answers": [
+      "Vũ Đình Sâm",
+      "Vu Dinh Sam"
+    ],
+    "documents": [
+      {
+        "id": "phu-trach-cu",
+        "text": "Người phụ trách kho lưu trữ vùng Tây là Hà Minh Tuệ. Thông tin phụ trách kho lưu trữ vùng Tây này thuộc nhiệm kỳ đã kết thúc.",
+        "primary": false
+      },
+      {
+        "id": "phu-trach-moi",
+        "primary": true,
+        "text": "Theo quyết định điều động mới nhất, Vũ Đình Sâm hiện phụ trách kho lưu trữ vùng Tây."
+      },
+      {
+        "id": "c6-nguoi-phu-trach-phu-1",
+        "text": "Phiếu chuyển yêu cầu ghi nội dung: Ai hiện phụ trách kho lưu trữ vùng Tây. Yêu cầu đã chuyển cho bộ phận chuyên môn, nội dung trả lời sẽ bổ sung ở kỳ sau.",
+        "primary": false
+      },
+      {
+        "id": "c6-nguoi-phu-trach-phu-2",
+        "text": "Mục lục tra cứu có dòng: Ai hiện phụ trách kho lưu trữ vùng Tây. Chi tiết xem bảng tổng hợp riêng, không in trong bản này.",
+        "primary": false
+      },
+      {
+        "id": "c6-nguoi-phu-trach-phu-3",
+        "text": "Biên bản giao ban nêu câu hỏi: Ai hiện phụ trách kho lưu trữ vùng Tây. Phần thảo luận được ghi chung và chưa kết luận.",
+        "primary": false
+      },
+      {
+        "id": "c6-nguoi-phu-trach-phu-4",
+        "text": "Ghi chú biên tập: Ai hiện phụ trách kho lưu trữ vùng Tây. Câu này cần rà soát lại cách diễn đạt trước khi đưa vào tài liệu.",
+        "primary": false
+      },
+      {
+        "id": "c6-nguoi-phu-trach-phu-5",
+        "text": "Danh mục câu hỏi thường gặp liệt kê: Ai hiện phụ trách kho lưu trữ vùng Tây. Phần trả lời đang chờ người phụ trách phê duyệt.",
+        "primary": false
+      },
+      {
+        "id": "c6-nguoi-phu-trach-phu-6",
+        "text": "Phiếu đề xuất tập huấn đề nghị bổ sung nội dung: Ai hiện phụ trách kho lưu trữ vùng Tây. vào chương trình cho nhân sự mới.",
+        "primary": false
+      },
+      {
+        "id": "c6-nguoi-phu-trach-phu-7",
+        "text": "Thư trao đổi nội bộ xác nhận đã nhận câu hỏi: Ai hiện phụ trách kho lưu trữ vùng Tây. và đang chờ bộ phận chuyên môn trả lời.",
+        "primary": false
+      }
+    ]
+  },
+  {
+    "id": "c7-han-nop-bao-cao",
+    "question": "Hạn nộp báo cáo quý là ngày bao nhiêu của tháng kế tiếp?",
+    "answers": [
+      "12",
+      "ngày 12"
+    ],
+    "documents": [
+      {
+        "id": "han-nop-cu",
+        "text": "Hạn nộp báo cáo quý là ngày 05 của tháng kế tiếp. Mốc hạn nộp báo cáo quý này đã được điều chỉnh và không còn áp dụng.",
+        "primary": false
+      },
+      {
+        "id": "han-nop-moi",
+        "primary": true,
+        "text": "Hạn nộp báo cáo quý được điều chỉnh thành ngày 12 của tháng kế tiếp."
+      },
+      {
+        "id": "han-nop-hinh-thuc",
+        "text": "Báo cáo quý nộp bằng bản điện tử, kèm chữ ký số của người phụ trách.",
+        "primary": false
+      },
+      {
+        "id": "c7-han-nop-bao-cao-phu-1",
+        "text": "Phiếu chuyển yêu cầu ghi nội dung: Hạn nộp báo cáo quý là ngày bao nhiêu của tháng kế tiếp. Yêu cầu đã chuyển cho bộ phận chuyên môn, nội dung trả lời sẽ bổ sung ở kỳ sau.",
+        "primary": false
+      },
+      {
+        "id": "c7-han-nop-bao-cao-phu-2",
+        "text": "Mục lục tra cứu có dòng: Hạn nộp báo cáo quý là ngày bao nhiêu của tháng kế tiếp. Chi tiết xem bảng tổng hợp riêng, không in trong bản này.",
+        "primary": false
+      },
+      {
+        "id": "c7-han-nop-bao-cao-phu-3",
+        "text": "Biên bản giao ban nêu câu hỏi: Hạn nộp báo cáo quý là ngày bao nhiêu của tháng kế tiếp. Phần thảo luận được ghi chung và chưa kết luận.",
+        "primary": false
+      },
+      {
+        "id": "c7-han-nop-bao-cao-phu-4",
+        "text": "Ghi chú biên tập: Hạn nộp báo cáo quý là ngày bao nhiêu của tháng kế tiếp. Câu này cần rà soát lại cách diễn đạt trước khi đưa vào tài liệu.",
+        "primary": false
+      },
+      {
+        "id": "c7-han-nop-bao-cao-phu-5",
+        "text": "Danh mục câu hỏi thường gặp liệt kê: Hạn nộp báo cáo quý là ngày bao nhiêu của tháng kế tiếp. Phần trả lời đang chờ người phụ trách phê duyệt.",
+        "primary": false
+      },
+      {
+        "id": "c7-han-nop-bao-cao-phu-6",
+        "text": "Phiếu đề xuất tập huấn đề nghị bổ sung nội dung: Hạn nộp báo cáo quý là ngày bao nhiêu của tháng kế tiếp. vào chương trình cho nhân sự mới.",
+        "primary": false
+      },
+      {
+        "id": "c7-han-nop-bao-cao-phu-7",
+        "text": "Thư trao đổi nội bộ xác nhận đã nhận câu hỏi: Hạn nộp báo cáo quý là ngày bao nhiêu của tháng kế tiếp. và đang chờ bộ phận chuyên môn trả lời.",
+        "primary": false
+      }
+    ]
+  }
+]

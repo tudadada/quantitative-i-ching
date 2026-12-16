@@ -1,0 +1,402 @@
+[
+  {
+    "case": "S21",
+    "A1": "không",
+    "A2": "không rõ",
+    "A3": "không",
+    "A4": "không",
+    "A5": "xét nghiệm tạng",
+    "C1": 16,
+    "D1": 0
+  },
+  {
+    "case": "S16",
+    "A1": "không",
+    "A2": "không rõ",
+    "A3": "có",
+    "A4": "có",
+    "A5": "xét nghiệm tạng",
+    "C1": 28,
+    "D1": 1
+  },
+  {
+    "case": "S11",
+    "A1": "không",
+    "A2": "không rõ",
+    "A3": "có",
+    "A4": "không",
+    "A5": "sinh hiệu",
+    "C1": 25,
+    "D1": 1
+  },
+  {
+    "case": "S31",
+    "A1": "không",
+    "A2": "không rõ",
+    "A3": "không",
+    "A4": "không",
+    "A5": "xét nghiệm tạng",
+    "C1": 15,
+    "D1": 0
+  },
+  {
+    "case": "S26",
+    "A1": "không",
+    "A2": "không rõ",
+    "A3": "có",
+    "A4": "không",
+    "A5": "sinh hiệu",
+    "C1": 75,
+    "D1": 2
+  },
+  {
+    "case": "S07",
+    "A1": "không",
+    "A2": "không rõ",
+    "A3": "không",
+    "A4": "không",
+    "A5": "bằng nhau",
+    "C1": 8,
+    "D1": 0
+  },
+  {
+    "case": "S23",
+    "A1": "không",
+    "A2": "không rõ",
+    "A3": "có",
+    "A4": "không",
+    "A5": "sinh hiệu",
+    "C1": 58,
+    "D1": 1
+  },
+  {
+    "case": "S22",
+    "A1": "không",
+    "A2": "không",
+    "A3": "có",
+    "A4": "có",
+    "A5": "xét nghiệm tạng",
+    "C1": 84,
+    "D1": 2
+  },
+  {
+    "case": "S38",
+    "A1": "không",
+    "A2": "không rõ",
+    "A3": "không",
+    "A4": "không rõ",
+    "A5": "xét nghiệm tạng",
+    "C1": 15,
+    "D1": 0
+  },
+  {
+    "case": "S35",
+    "A1": "không",
+    "A2": "không rõ",
+    "A3": "có",
+    "A4": "không",
+    "A5": "sinh hiệu",
+    "C1": 25,
+    "D1": 1
+  },
+  {
+    "case": "S33",
+    "A1": "không",
+    "A2": "không rõ",
+    "A3": "có",
+    "A4": "không",
+    "A5": "bằng nhau",
+    "C1": 38,
+    "D1": 1
+  },
+  {
+    "case": "S32",
+    "A1": "không",
+    "A2": "không",
+    "A3": "có",
+    "A4": "không",
+    "A5": "bằng nhau",
+    "C1": 90,
+    "D1": 2
+  },
+  {
+    "case": "S29",
+    "A1": "không",
+    "A2": "không rõ",
+    "A3": "không",
+    "A4": "có",
+    "A5": "xét nghiệm tạng",
+    "C1": 12,
+    "D1": 0
+  },
+  {
+    "case": "S04",
+    "A1": "không",
+    "A2": "không rõ",
+    "A3": "không",
+    "A4": "không",
+    "A5": "bằng nhau",
+    "C1": 6,
+    "D1": 0
+  },
+  {
+    "case": "S34",
+    "A1": "không",
+    "A2": "không rõ",
+    "A3": "không",
+    "A4": "không",
+    "A5": "xét nghiệm tạng",
+    "C1": 16,
+    "D1": 1
+  },
+  {
+    "case": "S36",
+    "A1": "không",
+    "A2": "không rõ",
+    "A3": "không",
+    "A4": "không",
+    "A5": "sinh hiệu",
+    "C1": 15,
+    "D1": 0
+  },
+  {
+    "case": "S24",
+    "A1": "không",
+    "A2": "có",
+    "A3": "có",
+    "A4": "không",
+    "A5": "bằng nhau",
+    "C1": 78,
+    "D1": 2
+  },
+  {
+    "case": "S18",
+    "A1": "không",
+    "A2": "không",
+    "A3": "có",
+    "A4": "không",
+    "A5": "bằng nhau",
+    "C1": 52,
+    "D1": 1
+  },
+  {
+    "case": "S05",
+    "A1": "không",
+    "A2": "không rõ",
+    "A3": "không",
+    "A4": "có",
+    "A5": "xét nghiệm tạng",
+    "C1": 45,
+    "D1": 1
+  },
+  {
+    "case": "S01",
+    "A1": "không",
+    "A2": "không rõ",
+    "A3": "không rõ",
+    "A4": "không",
+    "A5": "xét nghiệm tạng",
+    "C1": 6,
+    "D1": 0
+  },
+  {
+    "case": "S12",
+    "A1": "không",
+    "A2": "không rõ",
+    "A3": "có",
+    "A4": "không",
+    "A5": "sinh hiệu",
+    "C1": 28,
+    "D1": 1
+  },
+  {
+    "case": "S20",
+    "A1": "không",
+    "A2": "có",
+    "A3": "có",
+    "A4": "có",
+    "A5": "xét nghiệm tạng",
+    "C1": 82,
+    "D1": 2
+  },
+  {
+    "case": "S28",
+    "A1": "có",
+    "A2": "không",
+    "A3": "không",
+    "A4": "không",
+    "A5": "sinh hiệu",
+    "C1": 68,
+    "D1": 2
+  },
+  {
+    "case": "S27",
+    "A1": "không",
+    "A2": "không rõ",
+    "A3": "có",
+    "A4": "không",
+    "A5": "bằng nhau",
+    "C1": 55,
+    "D1": 1
+  },
+  {
+    "case": "S09",
+    "A1": "không",
+    "A2": "không rõ",
+    "A3": "không",
+    "A4": "không",
+    "A5": "sinh hiệu",
+    "C1": 10,
+    "D1": 0
+  },
+  {
+    "case": "S13",
+    "A1": "không",
+    "A2": "không rõ",
+    "A3": "không",
+    "A4": "không",
+    "A5": "bằng nhau",
+    "C1": 25,
+    "D1": 1
+  },
+  {
+    "case": "S39",
+    "A1": "không",
+    "A2": "không rõ",
+    "A3": "không",
+    "A4": "không",
+    "A5": "xét nghiệm tạng",
+    "C1": 14,
+    "D1": 0
+  },
+  {
+    "case": "S08",
+    "A1": "không",
+    "A2": "không rõ",
+    "A3": "không",
+    "A4": "không",
+    "A5": "sinh hiệu",
+    "C1": 6,
+    "D1": 0
+  },
+  {
+    "case": "S02",
+    "A1": "không",
+    "A2": "không rõ",
+    "A3": "không",
+    "A4": "không",
+    "A5": "bằng nhau",
+    "C1": 10,
+    "D1": 0
+  },
+  {
+    "case": "S25",
+    "A1": "không",
+    "A2": "không",
+    "A3": "có",
+    "A4": "có",
+    "A5": "xét nghiệm tạng",
+    "C1": 85,
+    "D1": 2
+  },
+  {
+    "case": "S14",
+    "A1": "không",
+    "A2": "không rõ",
+    "A3": "có",
+    "A4": "không rõ",
+    "A5": "sinh hiệu",
+    "C1": 55,
+    "D1": 1
+  },
+  {
+    "case": "S17",
+    "A1": "không",
+    "A2": "không rõ",
+    "A3": "không",
+    "A4": "không",
+    "A5": "bằng nhau",
+    "C1": 52,
+    "D1": 1
+  },
+  {
+    "case": "S06",
+    "A1": "không",
+    "A2": "có",
+    "A3": "không",
+    "A4": "có",
+    "A5": "xét nghiệm tạng",
+    "C1": 40,
+    "D1": 1
+  },
+  {
+    "case": "S30",
+    "A1": "không",
+    "A2": "không rõ",
+    "A3": "không",
+    "A4": "không",
+    "A5": "xét nghiệm tạng",
+    "C1": 26,
+    "D1": 1
+  },
+  {
+    "case": "S15",
+    "A1": "không",
+    "A2": "không rõ",
+    "A3": "không",
+    "A4": "không",
+    "A5": "bằng nhau",
+    "C1": 20,
+    "D1": 1
+  },
+  {
+    "case": "S37",
+    "A1": "không",
+    "A2": "không rõ",
+    "A3": "không",
+    "A4": "không",
+    "A5": "xét nghiệm tạng",
+    "C1": 12,
+    "D1": 0
+  },
+  {
+    "case": "S03",
+    "A1": "không",
+    "A2": "không rõ",
+    "A3": "không",
+    "A4": "không",
+    "A5": "xét nghiệm tạng",
+    "C1": 8,
+    "D1": 0
+  },
+  {
+    "case": "S10",
+    "A1": "không",
+    "A2": "không",
+    "A3": "không",
+    "A4": "không",
+    "A5": "bằng nhau",
+    "C1": 30,
+    "D1": 1
+  },
+  {
+    "case": "S40",
+    "A1": "không",
+    "A2": "không",
+    "A3": "có",
+    "A4": "không",
+    "A5": "sinh hiệu",
+    "C1": 95,
+    "D1": 2
+  },
+  {
+    "case": "S19",
+    "A1": "không",
+    "A2": "không",
+    "A3": "không",
+    "A4": "không",
+    "A5": "xét nghiệm tạng",
+    "C1": 20,
+    "D1": 1
+  }
+]

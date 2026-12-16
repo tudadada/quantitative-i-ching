@@ -1,0 +1,32 @@
+{
+ "registry": "skab_pump@3",
+ "subject": "SKAB industrial water pump (8 sensors, z-score relative to first 100 baseline points)",
+ "note": "English production schema for ICSP v0.6 (identical thresholds and D1 action table to skab_pump@2).",
+ "actions": [
+  {"level": 0, "p_max": 0.25, "label": "continue normal operation"},
+  {"level": 1, "p_min": 0.25, "p_max": 0.60, "label": "inspect pump"},
+  {"level": 2, "p_min": 0.60, "label": "emergency shutdown"}
+ ],
+ "nets": [
+  {
+   "id": "mech",
+   "label": "Mechanical & Hydraulic",
+   "axes": [
+    {"id": "acc1", "label": "Vibration 1 (Accelerometer1RMS)", "unit": "z", "direction": "abs", "center": 2.0, "scale_low": 1.0, "scale_high": 1.0, "steepness": 3.0},
+    {"id": "acc2", "label": "Vibration 2 (Accelerometer2RMS)", "unit": "z", "direction": "abs", "center": 2.0, "scale_low": 1.0, "scale_high": 1.0, "steepness": 3.0},
+    {"id": "pressure", "label": "Pressure", "unit": "z", "direction": "abs", "center": 2.0, "scale_low": 1.0, "scale_high": 1.0, "steepness": 3.0},
+    {"id": "flow", "label": "Volume Flow RateRMS", "unit": "z", "direction": "abs", "center": 2.0, "scale_low": 1.0, "scale_high": 1.0, "steepness": 3.0}
+   ]
+  },
+  {
+   "id": "elec",
+   "label": "Electrical & Thermal",
+   "axes": [
+    {"id": "current", "label": "Current", "unit": "z", "direction": "abs", "center": 2.0, "scale_low": 1.0, "scale_high": 1.0, "steepness": 3.0},
+    {"id": "voltage", "label": "Voltage", "unit": "z", "direction": "abs", "center": 2.0, "scale_low": 1.0, "scale_high": 1.0, "steepness": 3.0},
+    {"id": "temp", "label": "Temperature", "unit": "z", "direction": "abs", "center": 2.0, "scale_low": 1.0, "scale_high": 1.0, "steepness": 3.0},
+    {"id": "thermo", "label": "Thermocouple", "unit": "z", "direction": "abs", "center": 2.0, "scale_low": 1.0, "scale_high": 1.0, "steepness": 3.0}
+   ]
+  }
+ ]
+}

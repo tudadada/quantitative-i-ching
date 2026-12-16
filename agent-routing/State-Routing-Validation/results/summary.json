@@ -1,0 +1,736 @@
+{
+  "selected_penalties": {
+    "six_flags": 0.06,
+    "compact_three": 0.02,
+    "without_missing": 0.02,
+    "without_conflict": 0.06,
+    "without_unverified": 0.06,
+    "without_blocked": 0.08,
+    "without_stalled": 0.08,
+    "without_no_primary": 0.02
+  },
+  "validation_grid": {
+    "six_flags": {
+      "0.02": {
+        "tasks": 900,
+        "correct": 820,
+        "accuracy": 0.9111111111111111,
+        "mean_cost": 3.2044444444444444,
+        "cost_per_correct": 3.5170731707317073,
+        "utility": 0.7188444444444445
+      },
+      "0.04": {
+        "tasks": 900,
+        "correct": 820,
+        "accuracy": 0.9111111111111111,
+        "mean_cost": 3.2044444444444444,
+        "cost_per_correct": 3.5170731707317073,
+        "utility": 0.7188444444444445
+      },
+      "0.06": {
+        "tasks": 900,
+        "correct": 824,
+        "accuracy": 0.9155555555555556,
+        "mean_cost": 3.138888888888889,
+        "cost_per_correct": 3.4283980582524274,
+        "utility": 0.7272222222222222
+      },
+      "0.08": {
+        "tasks": 900,
+        "correct": 824,
+        "accuracy": 0.9155555555555556,
+        "mean_cost": 3.138888888888889,
+        "cost_per_correct": 3.4283980582524274,
+        "utility": 0.7272222222222222
+      },
+      "0.1": {
+        "tasks": 900,
+        "correct": 750,
+        "accuracy": 0.8333333333333334,
+        "mean_cost": 2.2644444444444445,
+        "cost_per_correct": 2.7173333333333334,
+        "utility": 0.6974666666666667
+      },
+      "0.14": {
+        "tasks": 900,
+        "correct": 537,
+        "accuracy": 0.5966666666666667,
+        "mean_cost": 0.6522222222222223,
+        "cost_per_correct": 1.0931098696461825,
+        "utility": 0.5575333333333333
+      }
+    },
+    "compact_three": {
+      "0.02": {
+        "tasks": 900,
+        "correct": 828,
+        "accuracy": 0.92,
+        "mean_cost": 3.161111111111111,
+        "cost_per_correct": 3.435990338164251,
+        "utility": 0.7303333333333334
+      },
+      "0.04": {
+        "tasks": 900,
+        "correct": 828,
+        "accuracy": 0.92,
+        "mean_cost": 3.161111111111111,
+        "cost_per_correct": 3.435990338164251,
+        "utility": 0.7303333333333334
+      },
+      "0.06": {
+        "tasks": 900,
+        "correct": 828,
+        "accuracy": 0.92,
+        "mean_cost": 3.161111111111111,
+        "cost_per_correct": 3.435990338164251,
+        "utility": 0.7303333333333334
+      },
+      "0.08": {
+        "tasks": 900,
+        "correct": 828,
+        "accuracy": 0.92,
+        "mean_cost": 3.161111111111111,
+        "cost_per_correct": 3.435990338164251,
+        "utility": 0.7303333333333334
+      },
+      "0.1": {
+        "tasks": 900,
+        "correct": 604,
+        "accuracy": 0.6711111111111111,
+        "mean_cost": 0.9511111111111111,
+        "cost_per_correct": 1.4172185430463575,
+        "utility": 0.6140444444444444
+      },
+      "0.14": {
+        "tasks": 900,
+        "correct": 597,
+        "accuracy": 0.6633333333333333,
+        "mean_cost": 0.92,
+        "cost_per_correct": 1.3869346733668342,
+        "utility": 0.6081333333333333
+      }
+    },
+    "without_missing": {
+      "0.02": {
+        "tasks": 900,
+        "correct": 824,
+        "accuracy": 0.9155555555555556,
+        "mean_cost": 3.2266666666666666,
+        "cost_per_correct": 3.5242718446601944,
+        "utility": 0.7219555555555556
+      },
+      "0.04": {
+        "tasks": 900,
+        "correct": 824,
+        "accuracy": 0.9155555555555556,
+        "mean_cost": 3.2266666666666666,
+        "cost_per_correct": 3.5242718446601944,
+        "utility": 0.7219555555555556
+      },
+      "0.06": {
+        "tasks": 900,
+        "correct": 824,
+        "accuracy": 0.9155555555555556,
+        "mean_cost": 3.2266666666666666,
+        "cost_per_correct": 3.5242718446601944,
+        "utility": 0.7219555555555556
+      },
+      "0.08": {
+        "tasks": 900,
+        "correct": 824,
+        "accuracy": 0.9155555555555556,
+        "mean_cost": 3.2266666666666666,
+        "cost_per_correct": 3.5242718446601944,
+        "utility": 0.7219555555555556
+      },
+      "0.1": {
+        "tasks": 900,
+        "correct": 824,
+        "accuracy": 0.9155555555555556,
+        "mean_cost": 3.2266666666666666,
+        "cost_per_correct": 3.5242718446601944,
+        "utility": 0.7219555555555556
+      },
+      "0.14": {
+        "tasks": 900,
+        "correct": 673,
+        "accuracy": 0.7477777777777778,
+        "mean_cost": 1.9088888888888889,
+        "cost_per_correct": 2.552748885586924,
+        "utility": 0.6332444444444444
+      }
+    },
+    "without_conflict": {
+      "0.02": {
+        "tasks": 900,
+        "correct": 819,
+        "accuracy": 0.91,
+        "mean_cost": 3.2333333333333334,
+        "cost_per_correct": 3.553113553113553,
+        "utility": 0.7160000000000001
+      },
+      "0.04": {
+        "tasks": 900,
+        "correct": 819,
+        "accuracy": 0.91,
+        "mean_cost": 3.2333333333333334,
+        "cost_per_correct": 3.553113553113553,
+        "utility": 0.7160000000000001
+      },
+      "0.06": {
+        "tasks": 900,
+        "correct": 820,
+        "accuracy": 0.9111111111111111,
+        "mean_cost": 3.2044444444444444,
+        "cost_per_correct": 3.5170731707317073,
+        "utility": 0.7188444444444445
+      },
+      "0.08": {
+        "tasks": 900,
+        "correct": 820,
+        "accuracy": 0.9111111111111111,
+        "mean_cost": 3.2044444444444444,
+        "cost_per_correct": 3.5170731707317073,
+        "utility": 0.7188444444444445
+      },
+      "0.1": {
+        "tasks": 900,
+        "correct": 749,
+        "accuracy": 0.8322222222222222,
+        "mean_cost": 2.338888888888889,
+        "cost_per_correct": 2.8104138851802403,
+        "utility": 0.6918888888888889
+      },
+      "0.14": {
+        "tasks": 900,
+        "correct": 570,
+        "accuracy": 0.6333333333333333,
+        "mean_cost": 0.8311111111111111,
+        "cost_per_correct": 1.312280701754386,
+        "utility": 0.5834666666666667
+      }
+    },
+    "without_unverified": {
+      "0.02": {
+        "tasks": 900,
+        "correct": 819,
+        "accuracy": 0.91,
+        "mean_cost": 3.2333333333333334,
+        "cost_per_correct": 3.553113553113553,
+        "utility": 0.7160000000000001
+      },
+      "0.04": {
+        "tasks": 900,
+        "correct": 820,
+        "accuracy": 0.9111111111111111,
+        "mean_cost": 3.2044444444444444,
+        "cost_per_correct": 3.5170731707317073,
+        "utility": 0.7188444444444445
+      },
+      "0.06": {
+        "tasks": 900,
+        "correct": 824,
+        "accuracy": 0.9155555555555556,
+        "mean_cost": 3.138888888888889,
+        "cost_per_correct": 3.4283980582524274,
+        "utility": 0.7272222222222222
+      },
+      "0.08": {
+        "tasks": 900,
+        "correct": 820,
+        "accuracy": 0.9111111111111111,
+        "mean_cost": 3.158888888888889,
+        "cost_per_correct": 3.4670731707317075,
+        "utility": 0.7215777777777779
+      },
+      "0.1": {
+        "tasks": 900,
+        "correct": 747,
+        "accuracy": 0.83,
+        "mean_cost": 2.2866666666666666,
+        "cost_per_correct": 2.755020080321285,
+        "utility": 0.6928
+      },
+      "0.14": {
+        "tasks": 900,
+        "correct": 537,
+        "accuracy": 0.5966666666666667,
+        "mean_cost": 0.6522222222222223,
+        "cost_per_correct": 1.0931098696461825,
+        "utility": 0.5575333333333333
+      }
+    },
+    "without_blocked": {
+      "0.02": {
+        "tasks": 900,
+        "correct": 622,
+        "accuracy": 0.6911111111111111,
+        "mean_cost": 3.9044444444444446,
+        "cost_per_correct": 5.64951768488746,
+        "utility": 0.4568444444444445
+      },
+      "0.04": {
+        "tasks": 900,
+        "correct": 640,
+        "accuracy": 0.7111111111111111,
+        "mean_cost": 3.8766666666666665,
+        "cost_per_correct": 5.4515625,
+        "utility": 0.4785111111111112
+      },
+      "0.06": {
+        "tasks": 900,
+        "correct": 640,
+        "accuracy": 0.7111111111111111,
+        "mean_cost": 3.8766666666666665,
+        "cost_per_correct": 5.4515625,
+        "utility": 0.4785111111111112
+      },
+      "0.08": {
+        "tasks": 900,
+        "correct": 680,
+        "accuracy": 0.7555555555555555,
+        "mean_cost": 3.307777777777778,
+        "cost_per_correct": 4.377941176470588,
+        "utility": 0.5570888888888889
+      },
+      "0.1": {
+        "tasks": 900,
+        "correct": 467,
+        "accuracy": 0.5188888888888888,
+        "mean_cost": 0.8655555555555555,
+        "cost_per_correct": 1.6680942184154175,
+        "utility": 0.46695555555555557
+      },
+      "0.14": {
+        "tasks": 900,
+        "correct": 467,
+        "accuracy": 0.5188888888888888,
+        "mean_cost": 0.8655555555555555,
+        "cost_per_correct": 1.6680942184154175,
+        "utility": 0.46695555555555557
+      }
+    },
+    "without_stalled": {
+      "0.02": {
+        "tasks": 900,
+        "correct": 820,
+        "accuracy": 0.9111111111111111,
+        "mean_cost": 3.2044444444444444,
+        "cost_per_correct": 3.5170731707317073,
+        "utility": 0.7188444444444445
+      },
+      "0.04": {
+        "tasks": 900,
+        "correct": 820,
+        "accuracy": 0.9111111111111111,
+        "mean_cost": 3.2044444444444444,
+        "cost_per_correct": 3.5170731707317073,
+        "utility": 0.7188444444444445
+      },
+      "0.06": {
+        "tasks": 900,
+        "correct": 820,
+        "accuracy": 0.9111111111111111,
+        "mean_cost": 3.2044444444444444,
+        "cost_per_correct": 3.5170731707317073,
+        "utility": 0.7188444444444445
+      },
+      "0.08": {
+        "tasks": 900,
+        "correct": 821,
+        "accuracy": 0.9122222222222223,
+        "mean_cost": 3.13,
+        "cost_per_correct": 3.431181485992692,
+        "utility": 0.7244222222222222
+      },
+      "0.1": {
+        "tasks": 900,
+        "correct": 747,
+        "accuracy": 0.83,
+        "mean_cost": 2.256666666666667,
+        "cost_per_correct": 2.718875502008032,
+        "utility": 0.6946
+      },
+      "0.14": {
+        "tasks": 900,
+        "correct": 537,
+        "accuracy": 0.5966666666666667,
+        "mean_cost": 0.6522222222222223,
+        "cost_per_correct": 1.0931098696461825,
+        "utility": 0.5575333333333333
+      }
+    },
+    "without_no_primary": {
+      "0.02": {
+        "tasks": 900,
+        "correct": 828,
+        "accuracy": 0.92,
+        "mean_cost": 3.161111111111111,
+        "cost_per_correct": 3.435990338164251,
+        "utility": 0.7303333333333334
+      },
+      "0.04": {
+        "tasks": 900,
+        "correct": 828,
+        "accuracy": 0.92,
+        "mean_cost": 3.161111111111111,
+        "cost_per_correct": 3.435990338164251,
+        "utility": 0.7303333333333334
+      },
+      "0.06": {
+        "tasks": 900,
+        "correct": 828,
+        "accuracy": 0.92,
+        "mean_cost": 3.161111111111111,
+        "cost_per_correct": 3.435990338164251,
+        "utility": 0.7303333333333334
+      },
+      "0.08": {
+        "tasks": 900,
+        "correct": 828,
+        "accuracy": 0.92,
+        "mean_cost": 3.161111111111111,
+        "cost_per_correct": 3.435990338164251,
+        "utility": 0.7303333333333334
+      },
+      "0.1": {
+        "tasks": 900,
+        "correct": 709,
+        "accuracy": 0.7877777777777778,
+        "mean_cost": 1.9133333333333333,
+        "cost_per_correct": 2.428772919605078,
+        "utility": 0.6729777777777779
+      },
+      "0.14": {
+        "tasks": 900,
+        "correct": 604,
+        "accuracy": 0.6711111111111111,
+        "mean_cost": 0.9511111111111111,
+        "cost_per_correct": 1.4172185430463575,
+        "utility": 0.6140444444444444
+      }
+    }
+  },
+  "test": {
+    "rules": {
+      "tasks": 1800,
+      "correct": 1549,
+      "accuracy": 0.8605555555555555,
+      "mean_cost": 3.6911111111111112,
+      "cost_per_correct": 4.28921885087153,
+      "utility": 0.6390888888888889
+    },
+    "six_flags": {
+      "tasks": 1800,
+      "correct": 1658,
+      "accuracy": 0.9211111111111111,
+      "mean_cost": 3.0883333333333334,
+      "cost_per_correct": 3.3528347406513874,
+      "utility": 0.7358111111111111
+    },
+    "compact_three": {
+      "tasks": 1800,
+      "correct": 1666,
+      "accuracy": 0.9255555555555556,
+      "mean_cost": 3.108888888888889,
+      "cost_per_correct": 3.3589435774309724,
+      "utility": 0.7390222222222224
+    },
+    "without_missing": {
+      "tasks": 1800,
+      "correct": 1658,
+      "accuracy": 0.9211111111111111,
+      "mean_cost": 3.168888888888889,
+      "cost_per_correct": 3.4402895054282268,
+      "utility": 0.730977777777778
+    },
+    "without_conflict": {
+      "tasks": 1800,
+      "correct": 1650,
+      "accuracy": 0.9166666666666666,
+      "mean_cost": 3.1483333333333334,
+      "cost_per_correct": 3.4345454545454546,
+      "utility": 0.7277666666666667
+    },
+    "without_unverified": {
+      "tasks": 1800,
+      "correct": 1658,
+      "accuracy": 0.9211111111111111,
+      "mean_cost": 3.0883333333333334,
+      "cost_per_correct": 3.3528347406513874,
+      "utility": 0.7358111111111111
+    },
+    "without_blocked": {
+      "tasks": 1800,
+      "correct": 1363,
+      "accuracy": 0.7572222222222222,
+      "mean_cost": 3.272777777777778,
+      "cost_per_correct": 4.322083639031548,
+      "utility": 0.5608555555555556
+    },
+    "without_stalled": {
+      "tasks": 1800,
+      "correct": 1658,
+      "accuracy": 0.9211111111111111,
+      "mean_cost": 3.077777777777778,
+      "cost_per_correct": 3.341375150784077,
+      "utility": 0.7364444444444446
+    },
+    "without_no_primary": {
+      "tasks": 1800,
+      "correct": 1666,
+      "accuracy": 0.9255555555555556,
+      "mean_cost": 3.108888888888889,
+      "cost_per_correct": 3.3589435774309724,
+      "utility": 0.7390222222222224
+    }
+  },
+  "test_by_scenario": {
+    "baseline": {
+      "rules": {
+        "tasks": 600,
+        "correct": 547,
+        "accuracy": 0.9116666666666666,
+        "mean_cost": 3.36,
+        "cost_per_correct": 3.6855575868372945,
+        "utility": 0.7100666666666668
+      },
+      "six_flags": {
+        "tasks": 600,
+        "correct": 564,
+        "accuracy": 0.94,
+        "mean_cost": 2.9883333333333333,
+        "cost_per_correct": 3.1790780141843973,
+        "utility": 0.7607
+      },
+      "compact_three": {
+        "tasks": 600,
+        "correct": 565,
+        "accuracy": 0.9416666666666667,
+        "mean_cost": 2.9983333333333335,
+        "cost_per_correct": 3.184070796460177,
+        "utility": 0.7617666666666667
+      },
+      "without_missing": {
+        "tasks": 600,
+        "correct": 565,
+        "accuracy": 0.9416666666666667,
+        "mean_cost": 3.078333333333333,
+        "cost_per_correct": 3.2690265486725663,
+        "utility": 0.7569666666666667
+      },
+      "without_conflict": {
+        "tasks": 600,
+        "correct": 564,
+        "accuracy": 0.94,
+        "mean_cost": 3.0683333333333334,
+        "cost_per_correct": 3.2641843971631204,
+        "utility": 0.7558999999999999
+      },
+      "without_unverified": {
+        "tasks": 600,
+        "correct": 564,
+        "accuracy": 0.94,
+        "mean_cost": 2.9883333333333333,
+        "cost_per_correct": 3.1790780141843973,
+        "utility": 0.7607
+      },
+      "without_blocked": {
+        "tasks": 600,
+        "correct": 503,
+        "accuracy": 0.8383333333333334,
+        "mean_cost": 3.091666666666667,
+        "cost_per_correct": 3.6878727634194832,
+        "utility": 0.6528333333333333
+      },
+      "without_stalled": {
+        "tasks": 600,
+        "correct": 566,
+        "accuracy": 0.9433333333333334,
+        "mean_cost": 2.9816666666666665,
+        "cost_per_correct": 3.1607773851590104,
+        "utility": 0.7644333333333334
+      },
+      "without_no_primary": {
+        "tasks": 600,
+        "correct": 565,
+        "accuracy": 0.9416666666666667,
+        "mean_cost": 2.9983333333333335,
+        "cost_per_correct": 3.184070796460177,
+        "utility": 0.7617666666666667
+      }
+    },
+    "tool_disruption": {
+      "rules": {
+        "tasks": 600,
+        "correct": 502,
+        "accuracy": 0.8366666666666667,
+        "mean_cost": 3.8183333333333334,
+        "cost_per_correct": 4.563745019920319,
+        "utility": 0.6075666666666667
+      },
+      "six_flags": {
+        "tasks": 600,
+        "correct": 548,
+        "accuracy": 0.9133333333333333,
+        "mean_cost": 3.276666666666667,
+        "cost_per_correct": 3.5875912408759123,
+        "utility": 0.7167333333333333
+      },
+      "compact_three": {
+        "tasks": 600,
+        "correct": 550,
+        "accuracy": 0.9166666666666666,
+        "mean_cost": 3.3133333333333335,
+        "cost_per_correct": 3.6145454545454547,
+        "utility": 0.7178666666666668
+      },
+      "without_missing": {
+        "tasks": 600,
+        "correct": 548,
+        "accuracy": 0.9133333333333333,
+        "mean_cost": 3.348333333333333,
+        "cost_per_correct": 3.6660583941605838,
+        "utility": 0.7124333333333334
+      },
+      "without_conflict": {
+        "tasks": 600,
+        "correct": 546,
+        "accuracy": 0.91,
+        "mean_cost": 3.3116666666666665,
+        "cost_per_correct": 3.639194139194139,
+        "utility": 0.7113
+      },
+      "without_unverified": {
+        "tasks": 600,
+        "correct": 548,
+        "accuracy": 0.9133333333333333,
+        "mean_cost": 3.276666666666667,
+        "cost_per_correct": 3.5875912408759123,
+        "utility": 0.7167333333333333
+      },
+      "without_blocked": {
+        "tasks": 600,
+        "correct": 379,
+        "accuracy": 0.6316666666666667,
+        "mean_cost": 3.6366666666666667,
+        "cost_per_correct": 5.757255936675461,
+        "utility": 0.41346666666666665
+      },
+      "without_stalled": {
+        "tasks": 600,
+        "correct": 547,
+        "accuracy": 0.9116666666666666,
+        "mean_cost": 3.2683333333333335,
+        "cost_per_correct": 3.5850091407678244,
+        "utility": 0.7155666666666667
+      },
+      "without_no_primary": {
+        "tasks": 600,
+        "correct": 550,
+        "accuracy": 0.9166666666666666,
+        "mean_cost": 3.3133333333333335,
+        "cost_per_correct": 3.6145454545454547,
+        "utility": 0.7178666666666668
+      }
+    },
+    "weak_sources": {
+      "rules": {
+        "tasks": 600,
+        "correct": 500,
+        "accuracy": 0.8333333333333334,
+        "mean_cost": 3.895,
+        "cost_per_correct": 4.674,
+        "utility": 0.5996333333333335
+      },
+      "six_flags": {
+        "tasks": 600,
+        "correct": 546,
+        "accuracy": 0.91,
+        "mean_cost": 3.0,
+        "cost_per_correct": 3.2967032967032965,
+        "utility": 0.73
+      },
+      "compact_three": {
+        "tasks": 600,
+        "correct": 551,
+        "accuracy": 0.9183333333333333,
+        "mean_cost": 3.015,
+        "cost_per_correct": 3.283121597096189,
+        "utility": 0.7374333333333332
+      },
+      "without_missing": {
+        "tasks": 600,
+        "correct": 545,
+        "accuracy": 0.9083333333333333,
+        "mean_cost": 3.08,
+        "cost_per_correct": 3.3908256880733947,
+        "utility": 0.7235333333333334
+      },
+      "without_conflict": {
+        "tasks": 600,
+        "correct": 540,
+        "accuracy": 0.9,
+        "mean_cost": 3.065,
+        "cost_per_correct": 3.4055555555555554,
+        "utility": 0.7161
+      },
+      "without_unverified": {
+        "tasks": 600,
+        "correct": 546,
+        "accuracy": 0.91,
+        "mean_cost": 3.0,
+        "cost_per_correct": 3.2967032967032965,
+        "utility": 0.73
+      },
+      "without_blocked": {
+        "tasks": 600,
+        "correct": 481,
+        "accuracy": 0.8016666666666666,
+        "mean_cost": 3.09,
+        "cost_per_correct": 3.8544698544698544,
+        "utility": 0.6162666666666666
+      },
+      "without_stalled": {
+        "tasks": 600,
+        "correct": 545,
+        "accuracy": 0.9083333333333333,
+        "mean_cost": 2.9833333333333334,
+        "cost_per_correct": 3.2844036697247705,
+        "utility": 0.7293333333333334
+      },
+      "without_no_primary": {
+        "tasks": 600,
+        "correct": 551,
+        "accuracy": 0.9183333333333333,
+        "mean_cost": 3.015,
+        "cost_per_correct": 3.283121597096189,
+        "utility": 0.7374333333333332
+      }
+    }
+  },
+  "six_minus_compact": {
+    "accuracy": {
+      "delta": -0.0044444444444444444,
+      "ci95": [
+        -0.010555555555555556,
+        0.0016666666666666668
+      ]
+    },
+    "cost": {
+      "delta": -0.020555555555555556,
+      "ci95": [
+        -0.02722222222222222,
+        -0.014444444444444446
+      ]
+    },
+    "utility": {
+      "delta": -0.00321111111111111,
+      "ci95": [
+        -0.009412222222222221,
+        0.0030008333333333293
+      ]
+    }
+  },
+  "supports_six_flags": false
+}

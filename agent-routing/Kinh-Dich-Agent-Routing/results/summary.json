@@ -1,0 +1,44 @@
+{
+  "training_tasks": 800,
+  "test_tasks": 400,
+  "models": {
+    "rules": {
+      "correct": 365,
+      "accuracy": 0.9125,
+      "mean_cost": 3.38,
+      "cost_per_correct": 3.7041095890410958,
+      "utility": 0.7097
+    },
+    "uniform": {
+      "correct": 370,
+      "accuracy": 0.925,
+      "mean_cost": 3.0375,
+      "cost_per_correct": 3.2837837837837838,
+      "utility": 0.74275
+    },
+    "one_bit": {
+      "correct": 370,
+      "accuracy": 0.925,
+      "mean_cost": 3.0375,
+      "cost_per_correct": 3.2837837837837838,
+      "utility": 0.74275
+    }
+  },
+  "comparisons": {
+    "rules": {
+      "delta_utility": 0.03305000000000002,
+      "interval95": [
+        0.002198750000000013,
+        0.0648025
+      ]
+    },
+    "uniform": {
+      "delta_utility": 0.0,
+      "interval95": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "passes": false
+}

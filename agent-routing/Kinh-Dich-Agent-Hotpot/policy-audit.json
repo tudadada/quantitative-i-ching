@@ -1,0 +1,21 @@
+{
+  "policy_cells": 384,
+  "cells_with_tool_unblocked": 192,
+  "differences": [
+    {
+      "state": 62,
+      "budget": 1,
+      "tool_blocked": true,
+      "uniform": "search",
+      "one_bit": "answer"
+    },
+    {
+      "state": 62,
+      "budget": 2,
+      "tool_blocked": true,
+      "uniform": "search",
+      "one_bit": "answer"
+    }
+  ],
+  "different_when_unblocked": 0
+}

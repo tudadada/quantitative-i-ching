@@ -1,0 +1,80 @@
+{
+ "by_cond": {
+  "C": {
+   "A_acc": 1.0,
+   "A5_acc": 1.0,
+   "brier": 0.12795249999999997,
+   "AUC_C1": 0.9740624999999999,
+   "mean_abs_dC1_pp": 1.1499999999999995,
+   "D1_agree": 1.0,
+   "corr_C1_p": 0.9818344934176443,
+   "mean_abs_C1_minus_p": 0.036961303248707764,
+   "msg_chars": 534.525,
+   "n": 80
+  },
+  "F": {
+   "A_acc": 1.0,
+   "A5_acc": 1.0,
+   "brier": 0.15527165,
+   "AUC_C1": 0.9475,
+   "mean_abs_dC1_pp": 0.0,
+   "D1_agree": 1.0,
+   "corr_C1_p": 0.9999997734177564,
+   "mean_abs_C1_minus_p": 0.00015421133539124577,
+   "msg_chars": 612.0,
+   "n": 80
+  },
+  "H": {
+   "A_acc": 1.0,
+   "A5_acc": 1.0,
+   "brier": 0.15527165,
+   "AUC_C1": 0.9475,
+   "mean_abs_dC1_pp": 0.0,
+   "D1_agree": 1.0,
+   "corr_C1_p": 0.9999997734177567,
+   "mean_abs_C1_minus_p": 0.00015421133539124575,
+   "msg_chars": 445.9,
+   "n": 80
+  },
+  "J": {
+   "A_acc": 1.0,
+   "A5_acc": 1.0,
+   "brier": 0.12857749999999998,
+   "AUC_C1": 0.9615624999999999,
+   "mean_abs_dC1_pp": 2.0,
+   "D1_agree": 0.95,
+   "corr_C1_p": 0.9787966516344467,
+   "mean_abs_C1_minus_p": 0.039566727894303155,
+   "msg_chars": 777.475,
+   "n": 80
+  },
+  "T1+T2": {
+   "A_acc": 1.0,
+   "A5_acc": 1.0,
+   "brier": 0.15527165,
+   "AUC_C1": 0.9475,
+   "mean_abs_dC1_pp": 0.0,
+   "D1_agree": 1.0,
+   "corr_C1_p": 0.9999997734177566,
+   "mean_abs_C1_minus_p": 0.00015421133539124854,
+   "msg_chars": 537.1,
+   "n": 80
+  }
+ },
+ "criteria": {
+  "1 nhất quán": true,
+  "2 đúng A1–A4": true,
+  "3 đọc cấu trúc A5": true,
+  "4 Brier": false,
+  "5 gọn": true
+ },
+ "pass": false,
+ "criteria_F_vs_C": {
+  "1 nhất quán": false,
+  "2 đúng A1–A4": true,
+  "3 đọc cấu trúc A5": true,
+  "4 Brier": false,
+  "5 gọn": false
+ },
+ "pass_F_vs_C": false
+}

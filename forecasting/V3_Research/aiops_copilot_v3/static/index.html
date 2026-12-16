@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>AIOps Hypercube Copilot v3.0</title>
+<style>
+  :root {
+    --bg: #0b1020; --card: #121a2f; --border: #233052; --text: #e2e8f0;
+    --muted: #94a3b8; --accent: #38bdf8; --ok: #22c55e; --warn: #f59e0b; --danger: #ef4444;
+  }
+  * { box-sizing: border-box; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; }
+  body { margin: 0; background: var(--bg); color: var(--text); padding: 18px 24px; }
+  h1, h2, h3 { margin: 0; }
+  .header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 18px; border-bottom: 1px solid var(--border); padding-bottom: 14px; }
+  .badge { display: inline-block; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; background: #1e293b; color: var(--accent); border: 1px solid var(--border); }
+  .controls { display: flex; flex-wrap: wrap; gap: 8px; }
+  button, select { background: #1a2542; color: var(--text); border: 1px solid var(--border); padding: 7px 12px; border-radius: 8px; cursor: pointer; font-size: 13px; }
+  button:hover { border-color: var(--accent); }
+  button.primary { background: #0284c7; border-color: #0284c7; font-weight: 600; }
+  button.danger { background: #7f1d1d; border-color: #ef4444; }
+  .grid-top { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-bottom: 16px; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 14px; }
+  .metric-val { font-size: 28px; font-weight: 700; margin-top: 6px; }
+  .sub-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 12px; margin-bottom: 16px; }
+  .bar-bg { background: #0f172a; height: 8px; border-radius: 99px; overflow: hidden; margin: 6px 0; }
+  .bar-fill { height: 100%; transition: width 0.25s; }
+  .axis-row { display: flex; justify-content: space-between; font-size: 12px; padding: 3px 0; border-bottom: 1px dashed #1e293b; color: var(--muted); }
+  .axis-row strong { color: var(--text); font-weight: 500; }
+  .two-col { display: grid; grid-template-columns: 1.2fr 1fr; gap: 12px; }
+  @media (max-width: 900px) { .two-col { grid-template-columns: 1fr; } }
+  pre { background: #090e1a; padding: 12px; border-radius: 8px; overflow-x: auto; font-size: 12px; border: 1px solid var(--border); color: #cbd5e1; white-space: pre-wrap; }
+  .inc-box { border: 1px solid var(--danger); background: rgba(127, 29, 29, 0.25); padding: 12px; border-radius: 10px; margin-bottom: 10px; }
+  .muted { color: var(--muted); font-size: 12px; }
+</style>
+</head>
+<body>
+  <div class="header">
+    <div>
+      <h1>AIOps Hypercube Copilot <span class="badge">v3.0 · 36-Channel</span></h1>
+      <div class="muted" id="metaLine">Loading...</div>
+    </div>
+    <div class="controls">
+      <button class="primary" onclick="stepTicks(1)">▶ Next 1 Tick</button>
+      <button onclick="stepTicks(3)">⏩ Step 3 Ticks</button>
+      <select id="faultSel" onchange="injectFault(this.value)">
+        <option value="none">Inject Fault: Normal</option>
+        <option value="disk_saturation">Disk Saturation Storm</option>
+        <option value="ddos_network_storm">Network DDoS / Socket Spike</option>
+        <option value="memory_leak_oom">Memory Leak / OOM Pressure</option>
+      </select>
+      <select id="lexSel" onchange="switchLexicon(this.value)">
+        <option value="engineering">Lexicon: Engineering (B2B)</option>
+        <option value="iching">Lexicon: 64 Quẻ Kinh Dịch</option>
+      </select>
+      <button onclick="saveModel()">💾 Save State</button>
+    </div>
+  </div>
+
+  <div class="grid-top">
+    <div class="card">
+      <div class="muted">System Risk (Debounced)</div>
+      <div class="metric-val" id="riskVal">--</div>
+      <div class="bar-bg"><div class="bar-fill" id="riskBar"></div></div>
+      <div class="muted" id="eventBadge">Event: --</div>
+    </div>
+    <div class="card">
+      <div class="muted">Internal Tension (Core)</div>
+      <div class="metric-val" id="tensionVal">--</div>
+      <div class="muted" id="balanceVal">Balance: --</div>
+    </div>
+    <div class="card">
+      <div class="muted">Macro Regime / Forecast</div>
+      <div style="font-size: 15px; font-weight: 600; margin-top: 6px;" id="regimeVal">--</div>
+      <div class="muted" style="margin-top: 4px;" id="forecastVal">Next: --</div>
+    </div>
+    <div class="card">
+      <div class="muted">Noise Filtering & Hybrid AI</div>
+      <div class="metric-val" id="suppressedVal">0</div>
+      <div class="muted" id="hybridVal">Suppressed spikes | Head: Zero-Shot</div>
+    </div>
+  </div>
+
+  <div class="card" style="margin-bottom: 16px;">
+    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+      <h3>Risk & Internal Tension Timeline (Last 60 ticks)</h3>
+      <span class="muted">Blue: System Risk | Amber: Internal Tension | Dashed Red: Alert Threshold (52%)</span>
+    </div>
+    <svg id="spark" viewBox="0 0 800 130" style="width:100%; height:130px; background:#090e1a; border-radius:8px; border:1px solid var(--border);"></svg>
+  </div>
+
+  <h3 style="margin-bottom: 10px;">6 Subsystems (36 Telemetry Channels)</h3>
+  <div class="sub-grid" id="subGrid"></div>
+
+  <div class="two-col">
+    <div class="card">
+      <h3 style="margin-bottom: 10px;">Active & Resolved Incidents (Feedback Retrains Model)</h3>
+      <div id="incidentsBox" class="muted">No active incidents. Inject a fault or step through telemetry.</div>
+    </div>
+    <div class="card">
+      <h3 style="margin-bottom: 10px;">Slack Webhook & LLM Copilot Payload Preview</h3>
+      <pre id="slackBox">Waiting for incident trigger...</pre>
+    </div>
+  </div>
+
+<script>
+function colorForRisk(r) {
+  if (r >= 0.52) return 'var(--danger)';
+  if (r >= 0.30) return 'var(--warn)';
+  return 'var(--ok)';
+}
+
+function renderSparkline(risks, tensions) {
+  const svg = document.getElementById('spark');
+  const w = 800, h = 130, pad = 10;
+  const line = (arr, color) => {
+    if (!arr || arr.length < 2) return '';
+    const pts = arr.map((v, i) => {
+      const x = pad + (i / Math.max(arr.length - 1, 1)) * (w - 2 * pad);
+      const y = h - pad - Math.min(Math.max(v, 0), 1) * (h - 2 * pad);
+      return `${x.toFixed(1)},${y.toFixed(1)}`;
+    }).join(' ');
+    return `<polyline fill="none" stroke="${color}" stroke-width="2.5" points="${pts}" />`;
+  };
+  const thrY = h - pad - 0.52 * (h - 2 * pad);
+  svg.innerHTML = `<line x1="0" y1="${thrY}" x2="${w}" y2="${thrY}" stroke="#ef4444" stroke-dasharray="5,5" stroke-width="1"/>`
+    + line(tensions, '#f59e0b') + line(risks, '#38bdf8');
+}
+
+function render(data) {
+  if (!data || !data.macro) return;
+  document.getElementById('metaLine').textContent =
+    `Instance: ${data.instance} | Source: ${data.source_mode} | Ground Truth: ${data.ground_truth_label ?? 'live'}`;
+
+  const incEv = data.incident_event || {};
+  const risk = incEv.risk ?? data.macro.system_risk;
+  const riskPct = (risk * 100).toFixed(1) + '%';
+  const rv = document.getElementById('riskVal');
+  rv.textContent = riskPct;
+  rv.style.color = colorForRisk(risk);
+  const rb = document.getElementById('riskBar');
+  rb.style.width = riskPct;
+  rb.style.background = colorForRisk(risk);
+  document.getElementById('eventBadge').textContent =
+    `Event: ${incEv.event || 'NORMAL'} (streak=${incEv.high_streak || 0}/3)`;
+
+  document.getElementById('tensionVal').textContent = (data.macro.internal_tension * 100).toFixed(1) + '%';
+  document.getElementById('balanceVal').textContent = `Balance: ${(data.macro.polarity_balance * 100).toFixed(1)}% | Harmony: ${(data.macro.structural_harmony * 100).toFixed(1)}%`;
+
+  document.getElementById('regimeVal').textContent = `${data.macro.primary_regime.name} ${data.macro.primary_regime.symbol}`;
+  document.getElementById('forecastVal').textContent = `Next: ${data.macro.forecast_regime.name} ${data.macro.forecast_regime.symbol}`;
+
+  document.getElementById('suppressedVal').textContent = incEv.suppressed_spikes ?? 0;
+  document.getElementById('hybridVal').textContent =
+    `Suppressed spikes | Head: ${data.supervised_active ? 'Supervised Active' : 'Zero-Shot'} (${data.labeled_feedback_count} labels)`;
+
+  renderSparkline(data.risk_history, data.tension_history);
+
+  const sg = document.getElementById('subGrid');
+  sg.innerHTML = data.subsystems.map(sub => {
+    const c = colorForRisk(sub.risk);
+    const axesHtml = sub.axes.map(a =>
+      `<div class="axis-row"><strong>${a.name}</strong><span>μ=${a.mu.toFixed(2)} δ=${a.delta.toFixed(2)} · ${a.quad.split(' ')[0]}</span></div>`
+    ).join('');
+    return `<div class="card">
+      <div style="display:flex; justify-content:space-between; align-items:center;">
+        <strong>${sub.name}</strong>
+        <span style="color:${c}; font-weight:700;">${(sub.risk*100).toFixed(1)}%</span>
+      </div>
+      <div class="bar-bg"><div class="bar-fill" style="width:${(sub.risk*100).toFixed(1)}%; background:${c};"></div></div>
+      <div class="muted" style="margin-bottom:6px;">${sub.regime} ${sub.symbol}</div>
+      ${axesHtml}
+    </div>`;
+  }).join('');
+
+  const allInc = [...(data.active_incidents || []), ...(data.resolved_incidents || [])];
+  const ib = document.getElementById('incidentsBox');
+  if (allInc.length === 0) {
+    ib.innerHTML = '<div class="muted">No incidents yet. Step through telemetry or select a simulated fault above.</div>';
+  } else {
+    ib.innerHTML = allInc.map(inc => `
+      <div class="inc-box" style="${inc.status === 'RESOLVED' ? 'border-color:var(--border); background:#0f172a;' : ''}">
+        <div style="display:flex; justify-content:space-between;">
+          <strong>${inc.incident_id} [${inc.status}]</strong>
+          <span>Peak ${(inc.peak_risk*100).toFixed(1)}%</span>
+        </div>
+        <div style="font-size:12px; margin:6px 0;">${inc.summary_text}</div>
+        <div style="display:flex; gap:8px; align-items:center;">
+          <button onclick="sendFeedback('${inc.incident_id}', true)">✓ True Incident</button>
+          <button class="danger" onclick="sendFeedback('${inc.incident_id}', false)">✗ False Alarm</button>
+          <span class="muted">${inc.feedback ? 'Feedback: ' + inc.feedback : ''}</span>
+        </div>
+      </div>
+    `).join('');
+  }
+
+  document.getElementById('slackBox').textContent = data.slack_preview
+    ? JSON.stringify(data.slack_preview, null, 2)
+    : 'Waiting for incident trigger (3 consecutive ticks >= 62%)...';
+}
+
+async function fetchState() { render(await (await fetch('/api/state')).json()); }
+async function stepTicks(n) { render(await (await fetch('/api/step', {method:'POST', body:JSON.stringify({steps:n})})).json()); }
+async function injectFault(f) { render(await (await fetch('/api/inject', {method:'POST', body:JSON.stringify({fault:f})})).json()); }
+async function switchLexicon(m) { render(await (await fetch('/api/lexicon', {method:'POST', body:JSON.stringify({mode:m})})).json()); }
+async function sendFeedback(id, isTrue) {
+  const res = await (await fetch('/api/feedback', {method:'POST', body:JSON.stringify({incident_id:id, is_true_incident:isTrue})})).json();
+  render(res.state);
+}
+async function saveModel() {
+  const res = await (await fetch('/api/save', {method:'POST', body:'{}'})).json();
+  alert('Saved model state to: ' + res.path);
+}
+fetchState();
+</script>
+</body>
+</html>

@@ -1,0 +1,180 @@
+{
+  "mode": "live",
+  "suite_sha256": "4ab4a9935f66a3b65440b8ae56c6950785513f6d1c7be29cc3030f01af5d8a34",
+  "rows": {
+    "Mức 2": [
+      {
+        "id": "A-capital",
+        "answer": "Paris",
+        "correct": true,
+        "quotes": {
+          "d1": "France is a country in western Europe. I"
+        },
+        "has_verbatim_quote": true,
+        "tokens": 120,
+        "model_calls": 1,
+        "seconds": 0.008330800000294403,
+        "tool_units": 2,
+        "errors": []
+      },
+      {
+        "id": "B-river",
+        "answer": "Paris",
+        "correct": false,
+        "quotes": {
+          "d1": "The Seine river flows through the capita"
+        },
+        "has_verbatim_quote": true,
+        "tokens": 120,
+        "model_calls": 1,
+        "seconds": 0.0035802000002149725,
+        "tool_units": 2,
+        "errors": []
+      },
+      {
+        "id": "C-broken",
+        "answer": "",
+        "correct": false,
+        "quotes": {},
+        "has_verbatim_quote": false,
+        "tokens": null,
+        "model_calls": 1,
+        "seconds": 0.002225700000053621,
+        "tool_units": 2,
+        "errors": [
+          "Model response did not match the answer format."
+        ]
+      }
+    ],
+    "Luật cố định": [
+      {
+        "id": "A-capital",
+        "answer": "Paris",
+        "correct": true,
+        "quotes": {
+          "d1": "France is a country in western Europe. I"
+        },
+        "has_verbatim_quote": true,
+        "tokens": 120,
+        "model_calls": 1,
+        "seconds": 0.0017266000004383386,
+        "tool_units": 1,
+        "errors": []
+      },
+      {
+        "id": "B-river",
+        "answer": "Paris",
+        "correct": false,
+        "quotes": {
+          "d1": "The Seine river flows through the capita"
+        },
+        "has_verbatim_quote": true,
+        "tokens": 120,
+        "model_calls": 1,
+        "seconds": 0.004207199999655131,
+        "tool_units": 1,
+        "errors": []
+      },
+      {
+        "id": "C-broken",
+        "answer": "",
+        "correct": false,
+        "quotes": {},
+        "has_verbatim_quote": false,
+        "tokens": null,
+        "model_calls": 1,
+        "seconds": 0.001597100000253704,
+        "tool_units": 1,
+        "errors": [
+          "Model response did not match the answer format."
+        ]
+      }
+    ],
+    "Agent đối chiếu (nhập kết quả)": [
+      {
+        "id": "A-capital",
+        "answer": "Paris",
+        "correct": true,
+        "quotes": {
+          "d1": "Its capital is Paris, which sits on the Seine."
+        },
+        "has_verbatim_quote": true,
+        "tokens": 300,
+        "seconds": 1.2,
+        "model_calls": 1
+      },
+      {
+        "id": "B-river",
+        "answer": "Seine",
+        "correct": true,
+        "quotes": {
+          "d1": "The Seine river flows through the capital city of France."
+        },
+        "has_verbatim_quote": true,
+        "tokens": 280,
+        "seconds": 1.1,
+        "model_calls": 1
+      },
+      {
+        "id": "C-broken",
+        "answer": "3 million",
+        "correct": false,
+        "quotes": {},
+        "has_verbatim_quote": false,
+        "tokens": 260,
+        "seconds": 1.0,
+        "model_calls": 1
+      }
+    ]
+  },
+  "metrics": {
+    "Mức 2": {
+      "cases": 3,
+      "correct": 1,
+      "accuracy": 0.3333333333333333,
+      "correct_with_quote": 1,
+      "tokens_coverage": 2,
+      "mean_tokens": null,
+      "tokens_per_correct": null,
+      "seconds_coverage": 3,
+      "mean_seconds": 0.004712233333520999,
+      "tool_units_coverage": 3,
+      "mean_tool_units": 2.0,
+      "tool_units_per_correct": 6.0,
+      "model_calls_coverage": 3,
+      "mean_model_calls": 1.0
+    },
+    "Luật cố định": {
+      "cases": 3,
+      "correct": 1,
+      "accuracy": 0.3333333333333333,
+      "correct_with_quote": 1,
+      "tokens_coverage": 2,
+      "mean_tokens": null,
+      "tokens_per_correct": null,
+      "seconds_coverage": 3,
+      "mean_seconds": 0.0025103000001157247,
+      "tool_units_coverage": 3,
+      "mean_tool_units": 1.0,
+      "tool_units_per_correct": 3.0,
+      "model_calls_coverage": 3,
+      "mean_model_calls": 1.0
+    },
+    "Agent đối chiếu (nhập kết quả)": {
+      "cases": 3,
+      "correct": 2,
+      "accuracy": 0.6666666666666666,
+      "correct_with_quote": 2,
+      "tokens_coverage": 3,
+      "mean_tokens": 280.0,
+      "tokens_per_correct": 420.0,
+      "seconds_coverage": 3,
+      "mean_seconds": 1.0999999999999999,
+      "tool_units_coverage": 0,
+      "mean_tool_units": null,
+      "tool_units_per_correct": null,
+      "model_calls_coverage": 3,
+      "mean_model_calls": 1.0
+    }
+  }
+}

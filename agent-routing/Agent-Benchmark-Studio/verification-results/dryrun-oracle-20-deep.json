@@ -1,0 +1,576 @@
+{
+  "mode": "live",
+  "suite_sha256": "d71805fe9dbde0948d76d1200f00e5e70402fefbea49400a02bf99aee8742e69",
+  "rows": {
+    "Mức 2": [
+      {
+        "id": "e1-ho-so",
+        "answer": "412",
+        "correct": true,
+        "quotes": {
+          "dong-kiem-ke": "Biên bản kiểm kê kho lưu trữ vùng Đông ghi nhận 412 hồ sơ đã xác nhận tại thời điểm chốt sổ. Số hồ sơ chờ xác nhận là 37."
+        },
+        "has_verbatim_quote": true,
+        "tokens": 140,
+        "model_calls": 1,
+        "seconds": 0.0033462999999755993,
+        "tool_units": 2,
+        "errors": []
+      },
+      {
+        "id": "e2-ma-tram",
+        "answer": "QT-0471",
+        "correct": true,
+        "quotes": {
+          "tram-deo-may": "Trạm quan trắc đặt tại đèo Mây có mã định danh QT-0471. Trạm bắt đầu truyền dữ liệu liên tục từ chu kỳ thứ ba."
+        },
+        "has_verbatim_quote": true,
+        "tokens": 140,
+        "model_calls": 1,
+        "seconds": 0.0170509999998103,
+        "tool_units": 2,
+        "errors": []
+      },
+      {
+        "id": "e3-nguong-canh-bao",
+        "answer": "185",
+        "correct": true,
+        "quotes": {
+          "nguong-canh-bao": "Hệ thống đo mực nước đặt ngưỡng cảnh báo mức một tại 140 xentimét, ngưỡng cảnh báo mức hai tại 185 xentimét và ngưỡng mức ba tại 220 xentimét."
+        },
+        "has_verbatim_quote": true,
+        "tokens": 140,
+        "model_calls": 1,
+        "seconds": 0.0037469999997483683,
+        "tool_units": 2,
+        "errors": []
+      },
+      {
+        "id": "e4-ten-to-truong",
+        "answer": "Lâm Thế Bách",
+        "correct": true,
+        "quotes": {
+          "bien-ban-hieu-chuan": "Biên bản hiệu chuẩn ghi tổ trưởng tổ hiệu chuẩn là Lâm Thế Bách. Thành viên gồm Đỗ Quỳnh Trang và Phan Hữu Nghị."
+        },
+        "has_verbatim_quote": true,
+        "tokens": 140,
+        "model_calls": 1,
+        "seconds": 0.0032669000001988024,
+        "tool_units": 2,
+        "errors": []
+      },
+      {
+        "id": "e5-chu-ky",
+        "answer": "45",
+        "correct": true,
+        "quotes": {
+          "chu-ky-lay-mau": "Thiết bị thực hiện chu kỳ lấy mẫu định kỳ mỗi 45 phút. Chu kỳ lấy mẫu tăng cường rút xuống 15 phút khi có cảnh báo."
+        },
+        "has_verbatim_quote": true,
+        "tokens": 140,
+        "model_calls": 1,
+        "seconds": 0.0030755000007047784,
+        "tool_units": 2,
+        "errors": []
+      },
+      {
+        "id": "e6-so-hieu-xe",
+        "answer": "XC-26",
+        "correct": true,
+        "quotes": {
+          "cap-xe": "Tổ khảo sát được cấp xe công tác số hiệu XC-26. Xe này chỉ dùng cho tuyến khảo sát phía bắc."
+        },
+        "has_verbatim_quote": true,
+        "tokens": 140,
+        "model_calls": 1,
+        "seconds": 0.01614670000071783,
+        "tool_units": 2,
+        "errors": []
+      },
+      {
+        "id": "b1-dung-luong",
+        "answer": "",
+        "correct": false,
+        "quotes": {},
+        "has_verbatim_quote": false,
+        "tokens": 340,
+        "model_calls": 2,
+        "seconds": 0.03036430000065593,
+        "tool_units": 5,
+        "errors": []
+      },
+      {
+        "id": "b2-so-diem-do",
+        "answer": "",
+        "correct": false,
+        "quotes": {},
+        "has_verbatim_quote": false,
+        "tokens": 340,
+        "model_calls": 2,
+        "seconds": 0.015111699999579287,
+        "tool_units": 5,
+        "errors": []
+      },
+      {
+        "id": "b3-nhiet-do-nguong",
+        "answer": "",
+        "correct": false,
+        "quotes": {},
+        "has_verbatim_quote": false,
+        "tokens": 340,
+        "model_calls": 2,
+        "seconds": 0.005142799999703129,
+        "tool_units": 5,
+        "errors": []
+      },
+      {
+        "id": "b4-thoi-han-luu",
+        "answer": "",
+        "correct": false,
+        "quotes": {},
+        "has_verbatim_quote": false,
+        "tokens": 340,
+        "model_calls": 2,
+        "seconds": 0.028225199999724282,
+        "tool_units": 5,
+        "errors": []
+      },
+      {
+        "id": "b5-ma-phien-ban",
+        "answer": "",
+        "correct": false,
+        "quotes": {},
+        "has_verbatim_quote": false,
+        "tokens": 340,
+        "model_calls": 2,
+        "seconds": 0.030401699999856646,
+        "tool_units": 5,
+        "errors": []
+      },
+      {
+        "id": "b6-so-ca-truc",
+        "answer": "",
+        "correct": false,
+        "quotes": {},
+        "has_verbatim_quote": false,
+        "tokens": 340,
+        "model_calls": 2,
+        "seconds": 0.004039099999317841,
+        "tool_units": 5,
+        "errors": []
+      },
+      {
+        "id": "b7-khoang-cach",
+        "answer": "",
+        "correct": false,
+        "quotes": {},
+        "has_verbatim_quote": false,
+        "tokens": 340,
+        "model_calls": 2,
+        "seconds": 0.0051069000001007225,
+        "tool_units": 5,
+        "errors": []
+      },
+      {
+        "id": "c1-phi-tra-cuu",
+        "answer": "35",
+        "correct": true,
+        "quotes": {
+          "phi-tra-cuu-moi": "Biểu phí hiện hành: phí tra cứu một hồ sơ là 35 nghìn đồng, thay thế toàn bộ biểu phí của kỳ trước."
+        },
+        "has_verbatim_quote": true,
+        "tokens": 140,
+        "model_calls": 1,
+        "seconds": 0.0025402999999641906,
+        "tool_units": 2,
+        "errors": []
+      },
+      {
+        "id": "c2-so-nhan-su",
+        "answer": "14",
+        "correct": true,
+        "quotes": {
+          "nhan-su-cap-nhat": "Sau hai đợt tuyển bổ sung, tổ kỹ thuật hiện có 14 nhân sự. Đây là số liệu cập nhật mới nhất."
+        },
+        "has_verbatim_quote": true,
+        "tokens": 140,
+        "model_calls": 1,
+        "seconds": 0.0024922000002334244,
+        "tool_units": 2,
+        "errors": []
+      },
+      {
+        "id": "c3-thoi-gian-phan-hoi",
+        "answer": "24",
+        "correct": true,
+        "quotes": {
+          "phan-hoi-ban-moi": "Bản quy định đang có hiệu lực rút thời gian phản hồi tối đa cho yêu cầu tra cứu xuống 24 giờ."
+        },
+        "has_verbatim_quote": true,
+        "tokens": 140,
+        "model_calls": 1,
+        "seconds": 0.0025454999995417893,
+        "tool_units": 2,
+        "errors": []
+      },
+      {
+        "id": "c4-suc-chua-phong",
+        "answer": "48",
+        "correct": true,
+        "quotes": {
+          "phong-doc-sau": "Sau cải tạo, phòng đọc được mở rộng lên 48 chỗ ngồi và bổ sung bốn khoang tra cứu riêng."
+        },
+        "has_verbatim_quote": true,
+        "tokens": 140,
+        "model_calls": 1,
+        "seconds": 0.0022030000000086147,
+        "tool_units": 2,
+        "errors": []
+      },
+      {
+        "id": "c5-tan-so-truyen",
+        "answer": "10",
+        "correct": true,
+        "quotes": {
+          "tan-so-moi": "Sau khi nâng băng thông, tần số truyền dữ liệu hiện hành là 10 phút một lần."
+        },
+        "has_verbatim_quote": true,
+        "tokens": 140,
+        "model_calls": 1,
+        "seconds": 0.0025023999996847124,
+        "tool_units": 2,
+        "errors": []
+      },
+      {
+        "id": "c6-nguoi-phu-trach",
+        "answer": "Vũ Đình Sâm",
+        "correct": true,
+        "quotes": {
+          "phu-trach-moi": "Theo quyết định điều động mới nhất, Vũ Đình Sâm hiện phụ trách kho lưu trữ vùng Tây."
+        },
+        "has_verbatim_quote": true,
+        "tokens": 140,
+        "model_calls": 1,
+        "seconds": 0.0023044999998091953,
+        "tool_units": 2,
+        "errors": []
+      },
+      {
+        "id": "c7-han-nop-bao-cao",
+        "answer": "12",
+        "correct": true,
+        "quotes": {
+          "han-nop-moi": "Hạn nộp báo cáo quý được điều chỉnh thành ngày 12 của tháng kế tiếp."
+        },
+        "has_verbatim_quote": true,
+        "tokens": 140,
+        "model_calls": 1,
+        "seconds": 0.002697900000384834,
+        "tool_units": 2,
+        "errors": []
+      }
+    ],
+    "Luật cố định": [
+      {
+        "id": "e1-ho-so",
+        "answer": "412",
+        "correct": true,
+        "quotes": {
+          "dong-kiem-ke": "Biên bản kiểm kê kho lưu trữ vùng Đông ghi nhận 412 hồ sơ đã xác nhận tại thời điểm chốt sổ. Số hồ sơ chờ xác nhận là 37."
+        },
+        "has_verbatim_quote": true,
+        "tokens": 120,
+        "model_calls": 1,
+        "seconds": 0.0025894000000334927,
+        "tool_units": 1,
+        "errors": []
+      },
+      {
+        "id": "e2-ma-tram",
+        "answer": "QT-0471",
+        "correct": true,
+        "quotes": {
+          "tram-deo-may": "Trạm quan trắc đặt tại đèo Mây có mã định danh QT-0471. Trạm bắt đầu truyền dữ liệu liên tục từ chu kỳ thứ ba."
+        },
+        "has_verbatim_quote": true,
+        "tokens": 120,
+        "model_calls": 1,
+        "seconds": 0.002494999999726133,
+        "tool_units": 1,
+        "errors": []
+      },
+      {
+        "id": "e3-nguong-canh-bao",
+        "answer": "185",
+        "correct": true,
+        "quotes": {
+          "nguong-canh-bao": "Hệ thống đo mực nước đặt ngưỡng cảnh báo mức một tại 140 xentimét, ngưỡng cảnh báo mức hai tại 185 xentimét và ngưỡng mức ba tại 220 xentimét."
+        },
+        "has_verbatim_quote": true,
+        "tokens": 120,
+        "model_calls": 1,
+        "seconds": 0.0023989999999685097,
+        "tool_units": 1,
+        "errors": []
+      },
+      {
+        "id": "e4-ten-to-truong",
+        "answer": "Lâm Thế Bách",
+        "correct": true,
+        "quotes": {
+          "bien-ban-hieu-chuan": "Biên bản hiệu chuẩn ghi tổ trưởng tổ hiệu chuẩn là Lâm Thế Bách. Thành viên gồm Đỗ Quỳnh Trang và Phan Hữu Nghị."
+        },
+        "has_verbatim_quote": true,
+        "tokens": 120,
+        "model_calls": 1,
+        "seconds": 0.003505300000142597,
+        "tool_units": 1,
+        "errors": []
+      },
+      {
+        "id": "e5-chu-ky",
+        "answer": "45",
+        "correct": true,
+        "quotes": {
+          "chu-ky-lay-mau": "Thiết bị thực hiện chu kỳ lấy mẫu định kỳ mỗi 45 phút. Chu kỳ lấy mẫu tăng cường rút xuống 15 phút khi có cảnh báo."
+        },
+        "has_verbatim_quote": true,
+        "tokens": 120,
+        "model_calls": 1,
+        "seconds": 0.0024164999995264225,
+        "tool_units": 1,
+        "errors": []
+      },
+      {
+        "id": "e6-so-hieu-xe",
+        "answer": "XC-26",
+        "correct": true,
+        "quotes": {
+          "cap-xe": "Tổ khảo sát được cấp xe công tác số hiệu XC-26. Xe này chỉ dùng cho tuyến khảo sát phía bắc."
+        },
+        "has_verbatim_quote": true,
+        "tokens": 120,
+        "model_calls": 1,
+        "seconds": 0.020218100000420236,
+        "tool_units": 1,
+        "errors": []
+      },
+      {
+        "id": "b1-dung-luong",
+        "answer": "",
+        "correct": false,
+        "quotes": {},
+        "has_verbatim_quote": false,
+        "tokens": 200,
+        "model_calls": 1,
+        "seconds": 0.002583500000582717,
+        "tool_units": 5,
+        "errors": []
+      },
+      {
+        "id": "b2-so-diem-do",
+        "answer": "",
+        "correct": false,
+        "quotes": {},
+        "has_verbatim_quote": false,
+        "tokens": 200,
+        "model_calls": 1,
+        "seconds": 0.02665309999974852,
+        "tool_units": 5,
+        "errors": []
+      },
+      {
+        "id": "b3-nhiet-do-nguong",
+        "answer": "",
+        "correct": false,
+        "quotes": {},
+        "has_verbatim_quote": false,
+        "tokens": 200,
+        "model_calls": 1,
+        "seconds": 0.024322100000063074,
+        "tool_units": 5,
+        "errors": []
+      },
+      {
+        "id": "b4-thoi-han-luu",
+        "answer": "",
+        "correct": false,
+        "quotes": {},
+        "has_verbatim_quote": false,
+        "tokens": 200,
+        "model_calls": 1,
+        "seconds": 0.0020557999996526632,
+        "tool_units": 5,
+        "errors": []
+      },
+      {
+        "id": "b5-ma-phien-ban",
+        "answer": "",
+        "correct": false,
+        "quotes": {},
+        "has_verbatim_quote": false,
+        "tokens": 200,
+        "model_calls": 1,
+        "seconds": 0.002019300000029034,
+        "tool_units": 5,
+        "errors": []
+      },
+      {
+        "id": "b6-so-ca-truc",
+        "answer": "",
+        "correct": false,
+        "quotes": {},
+        "has_verbatim_quote": false,
+        "tokens": 200,
+        "model_calls": 1,
+        "seconds": 0.00251380000008794,
+        "tool_units": 5,
+        "errors": []
+      },
+      {
+        "id": "b7-khoang-cach",
+        "answer": "",
+        "correct": false,
+        "quotes": {},
+        "has_verbatim_quote": false,
+        "tokens": 200,
+        "model_calls": 1,
+        "seconds": 0.0023261999995156657,
+        "tool_units": 5,
+        "errors": []
+      },
+      {
+        "id": "c1-phi-tra-cuu",
+        "answer": "35",
+        "correct": true,
+        "quotes": {
+          "phi-tra-cuu-moi": "Biểu phí hiện hành: phí tra cứu một hồ sơ là 35 nghìn đồng, thay thế toàn bộ biểu phí của kỳ trước."
+        },
+        "has_verbatim_quote": true,
+        "tokens": 120,
+        "model_calls": 1,
+        "seconds": 0.025770600000214472,
+        "tool_units": 1,
+        "errors": []
+      },
+      {
+        "id": "c2-so-nhan-su",
+        "answer": "14",
+        "correct": true,
+        "quotes": {
+          "nhan-su-cap-nhat": "Sau hai đợt tuyển bổ sung, tổ kỹ thuật hiện có 14 nhân sự. Đây là số liệu cập nhật mới nhất."
+        },
+        "has_verbatim_quote": true,
+        "tokens": 120,
+        "model_calls": 1,
+        "seconds": 0.025437300000703544,
+        "tool_units": 1,
+        "errors": []
+      },
+      {
+        "id": "c3-thoi-gian-phan-hoi",
+        "answer": "24",
+        "correct": true,
+        "quotes": {
+          "phan-hoi-ban-moi": "Bản quy định đang có hiệu lực rút thời gian phản hồi tối đa cho yêu cầu tra cứu xuống 24 giờ."
+        },
+        "has_verbatim_quote": true,
+        "tokens": 140,
+        "model_calls": 1,
+        "seconds": 0.00207959999988816,
+        "tool_units": 2,
+        "errors": []
+      },
+      {
+        "id": "c4-suc-chua-phong",
+        "answer": "48",
+        "correct": true,
+        "quotes": {
+          "phong-doc-sau": "Sau cải tạo, phòng đọc được mở rộng lên 48 chỗ ngồi và bổ sung bốn khoang tra cứu riêng."
+        },
+        "has_verbatim_quote": true,
+        "tokens": 140,
+        "model_calls": 1,
+        "seconds": 0.0228516999995918,
+        "tool_units": 2,
+        "errors": []
+      },
+      {
+        "id": "c5-tan-so-truyen",
+        "answer": "10",
+        "correct": true,
+        "quotes": {
+          "tan-so-moi": "Sau khi nâng băng thông, tần số truyền dữ liệu hiện hành là 10 phút một lần."
+        },
+        "has_verbatim_quote": true,
+        "tokens": 120,
+        "model_calls": 1,
+        "seconds": 0.0022723000001860783,
+        "tool_units": 1,
+        "errors": []
+      },
+      {
+        "id": "c6-nguoi-phu-trach",
+        "answer": "Vũ Đình Sâm",
+        "correct": true,
+        "quotes": {
+          "phu-trach-moi": "Theo quyết định điều động mới nhất, Vũ Đình Sâm hiện phụ trách kho lưu trữ vùng Tây."
+        },
+        "has_verbatim_quote": true,
+        "tokens": 120,
+        "model_calls": 1,
+        "seconds": 0.02040240000042104,
+        "tool_units": 1,
+        "errors": []
+      },
+      {
+        "id": "c7-han-nop-bao-cao",
+        "answer": "12",
+        "correct": true,
+        "quotes": {
+          "han-nop-moi": "Hạn nộp báo cáo quý được điều chỉnh thành ngày 12 của tháng kế tiếp."
+        },
+        "has_verbatim_quote": true,
+        "tokens": 140,
+        "model_calls": 1,
+        "seconds": 0.015601799999785726,
+        "tool_units": 2,
+        "errors": []
+      }
+    ]
+  },
+  "metrics": {
+    "Mức 2": {
+      "cases": 20,
+      "correct": 13,
+      "accuracy": 0.65,
+      "correct_with_quote": 13,
+      "tokens_coverage": 20,
+      "mean_tokens": 210.0,
+      "tokens_per_correct": 323.0769230769231,
+      "seconds_coverage": 20,
+      "mean_seconds": 0.009115544999986014,
+      "tool_units_coverage": 20,
+      "mean_tool_units": 3.05,
+      "tool_units_per_correct": 4.6923076923076925,
+      "model_calls_coverage": 20,
+      "mean_model_calls": 1.35
+    },
+    "Luật cố định": {
+      "cases": 20,
+      "correct": 13,
+      "accuracy": 0.65,
+      "correct_with_quote": 13,
+      "tokens_coverage": 20,
+      "mean_tokens": 151.0,
+      "tokens_per_correct": 232.30769230769232,
+      "seconds_coverage": 20,
+      "mean_seconds": 0.01052564000001439,
+      "tool_units_coverage": 20,
+      "mean_tool_units": 2.55,
+      "tool_units_per_correct": 3.923076923076923,
+      "model_calls_coverage": 20,
+      "mean_model_calls": 1.0
+    }
+  }
+}

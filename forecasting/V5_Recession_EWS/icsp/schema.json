@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ICSP v0.1 message",
+  "type": "object",
+  "required": ["icsp", "registry", "subject", "as_of", "header"],
+  "properties": {
+    "icsp": {"const": "0.1"},
+    "registry": {"type": "string", "pattern": "^[a-z0-9_]+@[0-9]+$"},
+    "subject": {"type": "string"},
+    "as_of": {"type": "string"},
+    "header": {
+      "type": "object",
+      "required": ["code", "hexagram", "n_danger", "danger", "moving", "flips12"],
+      "properties": {
+        "code": {"type": "string", "pattern": "^[01]{6}$"},
+        "hexagram": {"type": "integer", "minimum": 0, "maximum": 63},
+        "name": {"type": "string"},
+        "n_danger": {"type": "integer", "minimum": 0, "maximum": 6},
+        "danger": {"type": "array", "items": {"type": "integer", "minimum": 1, "maximum": 6}},
+        "moving": {"type": "array", "items": {"type": "integer", "minimum": 1, "maximum": 6}},
+        "flips12": {"type": "integer", "minimum": 0}
+      }
+    },
+    "body": {
+      "type": "object",
+      "properties": {
+        "axes": {"type": "array", "maxItems": 6, "items": {
+          "type": "object",
+          "required": ["hao", "id", "value", "threshold", "direction", "mu", "state"],
+          "properties": {
+            "hao": {"type": "integer", "minimum": 1, "maximum": 6},
+            "id": {"type": "string"}, "label": {"type": "string"},
+            "value": {"type": "number"}, "unit": {"type": "string"},
+            "threshold": {"type": "number"}, "direction": {"enum": ["high", "low"]},
+            "mu": {"type": "number", "minimum": 0, "maximum": 1}, "state": {"enum": [0, 1]}
+          }}},
+        "levels": {"type": "object", "additionalProperties": {"type": "number"}}
+      }
+    },
+    "model": {"type": "object", "required": ["name", "p_event_12m"],
+              "properties": {"name": {"type": "string"}, "p_event_12m": {"type": "number", "minimum": 0, "maximum": 1}}}
+  }
+}

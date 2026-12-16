@@ -1,0 +1,9 @@
+Tháng dữ liệu: 2026-10 (đặc trưng dùng số liệu tới tháng trước)
+Quẻ #4 | hào nguy hiểm: 1/6 | hào động: 1 | đổi hào 12 tháng: 4
+  Hào 1 Đường cong (min 18 tháng)    giá trị=+0.31  μ=0.28  ⚋ an toàn
+  Hào 2 Thắt chặt Fed 12 tháng       giá trị=-0.58  μ=0.02  ⚋ an toàn
+  Hào 3 Lạm phát CPI YoY             giá trị=+4.02  μ=0.51  ⚊ nguy hiểm
+  Hào 4 Tín dụng BAA Δ6 tháng        giá trị=-0.31  μ=0.01  ⚋ an toàn
+  Hào 5 Thất nghiệp (Sahm)           giá trị=+0.00  μ=0.01  ⚋ an toàn
+  Hào 6 Sản xuất CN YoY              giá trị=+1.75  μ=0.15  ⚋ an toàn
+Hào động: Lạm phát CPI YoY

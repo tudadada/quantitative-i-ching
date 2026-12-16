@@ -1,0 +1,49 @@
+# Secrets
+.env
+.env.*
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+
+# Lean
+.lake/
+build/
+*.olean
+
+# Toolchains and interpreters (fetch, do not vendor)
+lean-4.19.0-windows/
+lean-toolchain/lean-*/
+embedded312/
+pip-stage/
+python-*-amd64.exe
+*.dll
+*.lib
+*.a
+
+# Model weights and checkpoints
+*.safetensors
+*.ckpt
+checkpoint-*/
+
+# Third-party datasets (see data/README.md)
+sleep-edf/
+ds003969_data/
+*.edf
+*.bdf
+*.xes.gz
+
+# Archives (git is the version store)
+*.zip
+
+# OS / editor
+Thumbs.db
+desktop.ini
+.DS_Store
+debug.log

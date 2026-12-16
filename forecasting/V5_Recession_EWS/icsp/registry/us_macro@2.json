@@ -1,0 +1,95 @@
+{
+ "registry": "us_macro@2",
+ "subject": "Kinh tế Mỹ (theo tháng)",
+ "note": "v0.5: 1 mạng 6 tầng, cùng ngưỡng như us_macro@1; hạ quái = tầng 1–3 (tiền tệ, giá), thượng quái = tầng 4–6 (tín dụng, việc làm, sản xuất)",
+ "nets": [
+  {
+   "id": "macro",
+   "label": "Kinh tế vĩ mô",
+   "axes": [
+    {
+     "id": "curve_min18",
+     "label": "Đường cong 10Y−2Y (min 18 tháng)",
+     "unit": "%",
+     "direction": "low",
+     "center": 0.0,
+     "scale_low": 0.5,
+     "scale_high": 1.0,
+     "steepness": 3.0
+    },
+    {
+     "id": "fed_tight12",
+     "label": "Fed thắt chặt 12 tháng",
+     "unit": "điểm %",
+     "direction": "high",
+     "center": 1.5,
+     "scale_low": 1.5,
+     "scale_high": 1.5,
+     "steepness": 3.0
+    },
+    {
+     "id": "cpi_yoy",
+     "label": "Lạm phát CPI so cùng kỳ",
+     "unit": "%",
+     "direction": "high",
+     "center": 4.0,
+     "scale_low": 2.0,
+     "scale_high": 2.0,
+     "steepness": 3.0
+    },
+    {
+     "id": "baa_chg6",
+     "label": "Chênh lệch tín dụng BAA, Δ6 tháng",
+     "unit": "điểm %",
+     "direction": "high",
+     "center": 0.3,
+     "scale_low": 0.4,
+     "scale_high": 0.6,
+     "steepness": 3.0
+    },
+    {
+     "id": "sahm",
+     "label": "Chỉ số Sahm thất nghiệp",
+     "unit": "điểm %",
+     "direction": "high",
+     "center": 0.5,
+     "scale_low": 0.3,
+     "scale_high": 0.5,
+     "steepness": 3.0
+    },
+    {
+     "id": "indpro_yoy",
+     "label": "Sản xuất công nghiệp so cùng kỳ",
+     "unit": "%",
+     "direction": "low",
+     "center": 0.0,
+     "scale_low": 2.0,
+     "scale_high": 3.0,
+     "steepness": 3.0
+    }
+   ]
+  }
+ ],
+ "levels": [
+  {
+   "id": "UNRATE",
+   "label": "Tỉ lệ thất nghiệp",
+   "unit": "%"
+  },
+  {
+   "id": "FEDFUNDS",
+   "label": "Lãi suất Fed",
+   "unit": "%"
+  },
+  {
+   "id": "T10Y2Y",
+   "label": "Chênh lệch 10Y−2Y hiện tại",
+   "unit": "%"
+  },
+  {
+   "id": "BAA10YM",
+   "label": "Chênh lệch BAA−10Y hiện tại",
+   "unit": "%"
+  }
+ ]
+}

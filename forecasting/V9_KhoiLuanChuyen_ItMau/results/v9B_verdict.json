@@ -1,0 +1,58 @@
+{
+ "groups": [
+  [
+   "Accelerometer2RMS",
+   "Current",
+   "Volume Flow RateRMS"
+  ],
+  [
+   "Pressure",
+   "Thermocouple",
+   "Voltage"
+  ],
+  [
+   "Accelerometer1RMS",
+   "Temperature"
+  ]
+ ],
+ "tests": {
+  "HS1": {
+   "dAUC": -0.022991001202090966,
+   "p": 0.726,
+   "CI95": [
+    -0.09974644439842358,
+    0.05640280814036825
+   ],
+   "cmp": "Cube27 vs HGB_xml"
+  },
+  "HS2": {
+   "dAUC": -0.07053037751662883,
+   "p": 0.893,
+   "CI95": [
+    -0.16968651841352164,
+    0.0423855399680505
+   ],
+   "cmp": "Cube27 vs LogReg_xml"
+  },
+  "HS3": {
+   "dAUC": 0.01664505708629127,
+   "p": 0.277,
+   "CI95": [
+    -0.035258320737468235,
+    0.06999264210194786
+   ],
+   "cmp": "Tern8 vs HGB_xml"
+  }
+ },
+ "verdict": {
+  "HS3": {
+   "DAT": false
+  },
+  "HS1": {
+   "DAT": false
+  },
+  "HS2": {
+   "DAT": false
+  }
+ }
+}

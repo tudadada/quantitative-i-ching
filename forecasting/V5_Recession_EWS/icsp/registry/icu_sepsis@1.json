@@ -1,0 +1,205 @@
+{
+ "registry": "icu_sepsis@1",
+ "subject": "Bệnh nhân hồi sức (PhysioNet 2019, theo giờ, giá trị gần nhất đã đo)",
+ "note": "18 chỉ số = 3 mạng 6 tầng, chia theo chức năng. Ngưỡng theo tiêu chí lâm sàng SIRS/qSOFA/SOFA phổ biến, cố định 2026-11-29 trước H8. temp_dev = Temp−37; wbc_dev = WBC−8.",
+ "nets": [
+  {
+   "id": "vital",
+   "label": "Sinh hiệu",
+   "axes": [
+    {
+     "id": "map",
+     "label": "Huyết áp trung bình MAP",
+     "unit": "mmHg",
+     "direction": "low",
+     "center": 65.0,
+     "scale_low": 8.0,
+     "scale_high": 8.0,
+     "steepness": 3.0
+    },
+    {
+     "id": "sbp",
+     "label": "Huyết áp tâm thu",
+     "unit": "mmHg",
+     "direction": "low",
+     "center": 100.0,
+     "scale_low": 10.0,
+     "scale_high": 10.0,
+     "steepness": 3.0
+    },
+    {
+     "id": "resp",
+     "label": "Nhịp thở",
+     "unit": "lần/phút",
+     "direction": "high",
+     "center": 22.0,
+     "scale_low": 4.0,
+     "scale_high": 4.0,
+     "steepness": 3.0
+    },
+    {
+     "id": "hr",
+     "label": "Nhịp tim",
+     "unit": "lần/phút",
+     "direction": "high",
+     "center": 90.0,
+     "scale_low": 10.0,
+     "scale_high": 10.0,
+     "steepness": 3.0
+    },
+    {
+     "id": "temp_dev",
+     "label": "Độ lệch thân nhiệt so với 37",
+     "unit": "°C",
+     "direction": "abs",
+     "center": 1.0,
+     "scale_low": 0.5,
+     "scale_high": 0.5,
+     "steepness": 3.0
+    },
+    {
+     "id": "o2sat",
+     "label": "SpO2",
+     "unit": "%",
+     "direction": "low",
+     "center": 92.0,
+     "scale_low": 3.0,
+     "scale_high": 3.0,
+     "steepness": 3.0
+    }
+   ]
+  },
+  {
+   "id": "organ",
+   "label": "Xét nghiệm tạng",
+   "axes": [
+    {
+     "id": "lactate",
+     "label": "Lactate",
+     "unit": "mmol/L",
+     "direction": "high",
+     "center": 2.0,
+     "scale_low": 1.0,
+     "scale_high": 1.0,
+     "steepness": 3.0
+    },
+    {
+     "id": "creat",
+     "label": "Creatinine",
+     "unit": "mg/dL",
+     "direction": "high",
+     "center": 1.2,
+     "scale_low": 0.4,
+     "scale_high": 0.4,
+     "steepness": 3.0
+    },
+    {
+     "id": "plt",
+     "label": "Tiểu cầu",
+     "unit": "nghìn/µL",
+     "direction": "low",
+     "center": 150.0,
+     "scale_low": 40.0,
+     "scale_high": 40.0,
+     "steepness": 3.0
+    },
+    {
+     "id": "bili",
+     "label": "Bilirubin toàn phần",
+     "unit": "mg/dL",
+     "direction": "high",
+     "center": 1.2,
+     "scale_low": 0.6,
+     "scale_high": 0.6,
+     "steepness": 3.0
+    },
+    {
+     "id": "wbc_dev",
+     "label": "Độ lệch bạch cầu so với 8",
+     "unit": "nghìn/µL",
+     "direction": "abs",
+     "center": 4.0,
+     "scale_low": 2.0,
+     "scale_high": 2.0,
+     "steepness": 3.0
+    },
+    {
+     "id": "glucose",
+     "label": "Đường huyết",
+     "unit": "mg/dL",
+     "direction": "high",
+     "center": 140.0,
+     "scale_low": 30.0,
+     "scale_high": 30.0,
+     "steepness": 3.0
+    }
+   ]
+  },
+  {
+   "id": "gas",
+   "label": "Khí máu – điện giải",
+   "axes": [
+    {
+     "id": "ph",
+     "label": "pH máu",
+     "unit": "",
+     "direction": "low",
+     "center": 7.35,
+     "scale_low": 0.05,
+     "scale_high": 0.05,
+     "steepness": 3.0
+    },
+    {
+     "id": "hco3",
+     "label": "Bicarbonate HCO3",
+     "unit": "mmol/L",
+     "direction": "low",
+     "center": 22.0,
+     "scale_low": 3.0,
+     "scale_high": 3.0,
+     "steepness": 3.0
+    },
+    {
+     "id": "be",
+     "label": "Kiềm dư (Base excess)",
+     "unit": "mmol/L",
+     "direction": "low",
+     "center": -2.0,
+     "scale_low": 2.0,
+     "scale_high": 2.0,
+     "steepness": 3.0
+    },
+    {
+     "id": "paco2",
+     "label": "PaCO2",
+     "unit": "mmHg",
+     "direction": "low",
+     "center": 32.0,
+     "scale_low": 4.0,
+     "scale_high": 4.0,
+     "steepness": 3.0
+    },
+    {
+     "id": "fio2",
+     "label": "Tỉ lệ oxy thở vào FiO2",
+     "unit": "",
+     "direction": "high",
+     "center": 0.4,
+     "scale_low": 0.1,
+     "scale_high": 0.1,
+     "steepness": 3.0
+    },
+    {
+     "id": "bun",
+     "label": "Ure máu BUN",
+     "unit": "mg/dL",
+     "direction": "high",
+     "center": 20.0,
+     "scale_low": 8.0,
+     "scale_high": 8.0,
+     "steepness": 3.0
+    }
+   ]
+  }
+ ]
+}

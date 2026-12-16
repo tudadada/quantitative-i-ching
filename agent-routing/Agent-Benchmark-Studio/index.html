@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agent Benchmark Studio</title>
+<style>
+:root{color-scheme:light;--ink:#132c29;--dim:#47625d;--line:#cdded7;--accent:#085c47;--bg:#eff5f1;--card:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Segoe UI",system-ui,sans-serif}
+main{max-width:1180px;margin:auto;padding:36px 22px 54px}header{display:flex;gap:24px;justify-content:space-between;align-items:end;margin-bottom:26px;flex-wrap:wrap}
+h1{font-size:clamp(2rem,5vw,3.55rem);line-height:1.05;letter-spacing:-.055em;margin:0 0 10px}h2{font-size:1.28rem;margin:0 0 10px}p{margin:0 0 12px;color:var(--dim)}
+.grid{display:grid;gap:18px;grid-template-columns:minmax(260px,340px) minmax(0,1fr)}
+section,details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+label{font-weight:600;display:block;margin:10px 0 4px;font-size:.92rem}input{width:100%;padding:8px 10px;border:1px solid #78978c;border-radius:7px;background:#fff;color:var(--ink);font:inherit}
+input[type=file]{font-size:.82rem}button{border:1px solid var(--accent);border-radius:8px;background:#fff;color:var(--accent);font:600 .92rem "Segoe UI",sans-serif;padding:10px 14px;cursor:pointer}button.primary{background:var(--accent);color:#fff}button:disabled{opacity:.48;cursor:wait}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:15px}.params{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#status{font-weight:650;padding:10px 12px;border-radius:7px;background:#eaf3ee;margin-bottom:12px}#status.error{color:#8a251b;background:#fff1ee}
+.table{overflow:auto}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}th,td{text-align:left;border-bottom:1px solid var(--line);padding:9px;white-space:nowrap}th{font-size:.82rem;color:var(--dim)}
+details{padding:12px;margin-top:12px}summary{cursor:pointer;font-weight:600}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:.83rem;max-height:420px;overflow:auto}
+small{display:block;color:var(--dim);margin-top:7px}[hidden]{display:none!important}
+@media(max-width:760px){main{padding:22px 14px}.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body><main>
+<header><div><h1>Agent Benchmark Studio</h1><p>So sánh chất lượng và chi phí trên cùng bộ câu hỏi.</p></div><button type="button" id="demo" class="primary">Chạy mô phỏng 400 câu</button></header>
+<div class="grid">
+<section aria-labelledby="setup"><h2 id="setup">Thiết lập phép đo thật</h2>
+<form id="config">
+<label for="suite">Bộ câu hỏi JSON</label><input id="suite" type="file" accept=".json,application/json" required>
+<div class="actions"><button type="button" id="sample">Tải bộ câu hỏi mẫu</button><button type="button" id="template">Tải mẫu kết quả agent khác</button></div>
+<label for="external">Kết quả agent khác (tùy chọn)</label><input id="external" type="file" accept=".json,application/json">
+<label for="endpoint">API base URL tương thích OpenAI</label><input id="endpoint" value="http://127.0.0.1:11434/v1" required>
+<label for="model">Tên mô hình</label><input id="model" required placeholder="Tên model trên endpoint">
+<label for="key">API key (nếu cần)</label><input id="key" type="password" autocomplete="off">
+<div class="params"><div><label for="budget">Ngân sách công cụ</label><input id="budget" type="number" min="0" max="5" value="5" required></div><div><label for="calls">Lượt gọi mỗi câu</label><input id="calls" type="number" min="1" max="6" value="3" required></div></div>
+<small>Gửi câu hỏi và các đoạn truy xuất đến endpoint đã nhập. Endpoint tính phí có thể phát sinh chi phí. Tối đa 20 câu mỗi lần chạy.</small>
+<div class="actions"><button class="primary" type="submit" id="compare">Chạy đối chiếu trên LLM</button></div>
+</form></section>
+<section aria-labelledby="results"><h2 id="results">Kết quả</h2>
+<p role="status" id="status">Chưa chạy. Bạn có thể chạy mô phỏng mà không cần API key.</p>
+<div class="table" id="metrics" hidden><table>
+<thead><tr><th>Bộ điều phối</th><th>Đúng / Tổng</th><th>Đúng có trích</th><th>Token / câu đúng</th><th>Chi phí công cụ / câu đúng</th><th>Giây / câu</th></tr></thead><tbody id="body"></tbody>
+</table></div>
+<small id="notes" hidden></small>
+<div class="actions"><button type="button" id="export" hidden>Tải báo cáo JSON</button></div>
+<details id="details" hidden><summary>Chi tiết từng câu</summary><pre id="rows"></pre></details>
+</section></div></main>
+<script>
+const el = id => document.getElementById(id);
+const number = new Intl.NumberFormat('vi', {maximumFractionDigits: 2});
+const fmt = x => x == null ? '—' : number.format(x);
+let report;
+const buttons = ['demo','sample','template','compare','export'];
+const example = [{
+  id:'sample-1',question:'Kho lưu trữ có bao nhiêu hồ sơ?',answers:['17'],
+  documents:[{id:'archive',text:'Kho lưu trữ có 17 hồ sơ đã được xác nhận.',primary:true},
+    {id:'note',text:'Kho lưu trữ được mở vào thứ Hai.'}]
+}];
+function download(name, obj) {
+  const url = URL.createObjectURL(new Blob([JSON.stringify(obj,null,2)], {type:'application/json'}));
+  const a = document.createElement('a'); a.href = url; a.download = name; a.click();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+async function readFile(id) {
+  const file = el(id).files[0]; if (!file) throw Error('Hãy chọn bộ câu hỏi JSON.');
+  if(file.size > 2000000) throw Error('Tệp vượt giới hạn 2 MB.');
+  return JSON.parse(await file.text());
+}
+async function post(path, data) {
+  const response = await fetch(path,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});
+  const value = await response.json();
+  if(!response.ok) throw Error(value.error || 'Phép đo không hoàn tất.');
+  return value;
+}
+function show(value) {
+  report = value;
+  el('body').replaceChildren();
+  for(const [name, row] of Object.entries(value.metrics)) {
+    const tr = document.createElement('tr');
+    for(const item of [name, row.correct + '/' + row.cases + ' · ' + fmt(row.accuracy*100) + '%',
+      value.mode === 'simulation' ? '—' : row.correct_with_quote, fmt(row.tokens_per_correct),
+      fmt(row.tool_units_per_correct), fmt(row.mean_seconds)]) {
+      const td = document.createElement('td'); td.textContent = item; tr.append(td);
+    }
+    el('body').append(tr);
+  }
+  el('notes').textContent = value.mode === 'simulation'
+    ? 'Mô phỏng. Chi phí công cụ là đơn vị quy ước; thời gian chỉ là thời gian chạy mô phỏng.'
+    : 'Đúng = khớp đáp án đã chuẩn hóa. Có trích = có đoạn nguyên văn, không đánh giá hàm ý. Token và thời gian của agent nhập do bên chạy agent cung cấp. Đối chiếu ngoài cần dùng đúng bộ tài liệu và điều kiện đã khai báo.';
+  const errors = Object.values(value.rows).flat().reduce((n,row)=>n+(row.errors||[]).length,0);
+  el('status').textContent = value.mode === 'simulation' ? 'Hoàn tất mô phỏng'
+    : 'Hoàn tất lần chạy LLM' + (errors ? ' · ' + errors + ' lỗi endpoint/phản hồi, xem chi tiết' : '');
+  el('rows').textContent = JSON.stringify(value.rows,null,2);
+  for(const id of ['metrics','notes','export','details']) el(id).hidden = false;
+}
+async function busy(work) {
+  buttons.forEach(id => el(id).disabled = true); el('status').classList.remove('error');
+  el('status').textContent = 'Đang xử lý…';
+  try { await work(); }
+  catch(e) { el('status').textContent = e.message; el('status').classList.add('error'); }
+  finally { buttons.forEach(id => el(id).disabled = false); }
+}
+el('sample').onclick=()=>download('benchmark-sample.json',example);
+el('demo').onclick=()=>busy(async()=>show(await post('/api/demo',{})));
+el('template').onclick=()=>busy(async()=>{
+  const cases=await readFile('suite');
+  download('external-results-template.json',await post('/api/template',{cases}));
+  el('status').textContent='Đã tạo mẫu kết quả cho bộ câu hỏi.';
+});
+el('export').onclick=()=>download('agent-benchmark-report.json',report);
+el('config').onsubmit=event=>{
+  event.preventDefault();
+  busy(async()=>{
+    const data={cases:await readFile('suite'),base_url:el('endpoint').value,model:el('model').value,
+                api_key:el('key').value,budget:el('budget').valueAsNumber,max_calls:el('calls').valueAsNumber};
+    try {
+      if(el('external').files.length) data.external=await readFile('external');
+      show(await post('/api/compare',data));
+    } finally {
+      el('key').value='';
+    }
+  });
+};
+</script></body></html>

@@ -1,0 +1,7 @@
+# Evaluation plan, locked before execution
+
+Question: does the six-flag representation help compared with a simpler representation using the same budget-aware planner? Preserve the existing synthetic environment. Learn from IDs 0–799 using three exploratory passes per task. Validation IDs are 20000–20899, 300 per scenario; test IDs are 30000–31799, 600 per scenario. Scenarios are baseline, tool disruption, and weak sources.
+
+Compare all six flags, a compact three-flag representation (missing evidence, unverified, tool blocked), and each leave-one-flag-out representation. Use the same exploratory histories, action costs, five-unit budget, finite-horizon planning, total pseudocount mass, and penalty grid. Use the same self-loop prior weight and distribute remaining mass uniformly over other states in each reduced space. Select penalty independently for each representation on validation, maximizing accuracy minus 0.06 times cost; ties choose lower cost then the smaller penalty. Freeze selections for test.
+
+Primary comparison: six flags versus compact three flags on the held-out test, with a paired 95% bootstrap interval resampling tasks within scenario. Report accuracy, cost, cost per correct answer and the same business utility. An interval entirely above zero supports the richer representation within simulation. Leave-one-out and the fixed-rule baseline are descriptive. No post-test parameter tuning. Costs are synthetic tool units.

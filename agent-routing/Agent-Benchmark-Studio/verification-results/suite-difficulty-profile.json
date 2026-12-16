@@ -1,0 +1,142 @@
+[
+  {
+    "case": "e1-ho-so",
+    "target_rank": 1,
+    "achieved_rank": 1,
+    "documents": 3,
+    "retrievable": 3
+  },
+  {
+    "case": "e2-ma-tram",
+    "target_rank": 2,
+    "achieved_rank": 2,
+    "documents": 4,
+    "retrievable": 4
+  },
+  {
+    "case": "e3-nguong-canh-bao",
+    "target_rank": 2,
+    "achieved_rank": 2,
+    "documents": 3,
+    "retrievable": 3
+  },
+  {
+    "case": "e4-ten-to-truong",
+    "target_rank": 3,
+    "achieved_rank": 3,
+    "documents": 4,
+    "retrievable": 4
+  },
+  {
+    "case": "e5-chu-ky",
+    "target_rank": 3,
+    "achieved_rank": 3,
+    "documents": 4,
+    "retrievable": 4
+  },
+  {
+    "case": "e6-so-hieu-xe",
+    "target_rank": 3,
+    "achieved_rank": 3,
+    "documents": 5,
+    "retrievable": 5
+  },
+  {
+    "case": "b1-dung-luong",
+    "target_rank": 4,
+    "achieved_rank": 4,
+    "documents": 4,
+    "retrievable": 4
+  },
+  {
+    "case": "b2-so-diem-do",
+    "target_rank": 4,
+    "achieved_rank": 4,
+    "documents": 4,
+    "retrievable": 4
+  },
+  {
+    "case": "b3-nhiet-do-nguong",
+    "target_rank": 4,
+    "achieved_rank": 4,
+    "documents": 4,
+    "retrievable": 4
+  },
+  {
+    "case": "b4-thoi-han-luu",
+    "target_rank": 5,
+    "achieved_rank": 5,
+    "documents": 5,
+    "retrievable": 5
+  },
+  {
+    "case": "b5-ma-phien-ban",
+    "target_rank": 5,
+    "achieved_rank": 5,
+    "documents": 5,
+    "retrievable": 5
+  },
+  {
+    "case": "b6-so-ca-truc",
+    "target_rank": 5,
+    "achieved_rank": 5,
+    "documents": 5,
+    "retrievable": 5
+  },
+  {
+    "case": "b7-khoang-cach",
+    "target_rank": 6,
+    "achieved_rank": 6,
+    "documents": 6,
+    "retrievable": 6
+  },
+  {
+    "case": "c1-phi-tra-cuu",
+    "target_rank": 6,
+    "achieved_rank": 6,
+    "documents": 8,
+    "retrievable": 8
+  },
+  {
+    "case": "c2-so-nhan-su",
+    "target_rank": 6,
+    "achieved_rank": 6,
+    "documents": 7,
+    "retrievable": 7
+  },
+  {
+    "case": "c3-thoi-gian-phan-hoi",
+    "target_rank": 7,
+    "achieved_rank": 7,
+    "documents": 8,
+    "retrievable": 8
+  },
+  {
+    "case": "c4-suc-chua-phong",
+    "target_rank": 7,
+    "achieved_rank": 7,
+    "documents": 7,
+    "retrievable": 7
+  },
+  {
+    "case": "c5-tan-so-truyen",
+    "target_rank": 8,
+    "achieved_rank": 8,
+    "documents": 10,
+    "retrievable": 10
+  },
+  {
+    "case": "c6-nguoi-phu-trach",
+    "target_rank": 8,
+    "achieved_rank": 8,
+    "documents": 9,
+    "retrievable": 9
+  },
+  {
+    "case": "c7-han-nop-bao-cao",
+    "target_rank": 9,
+    "achieved_rank": 9,
+    "documents": 10,
+    "retrievable": 10
+  }
+]

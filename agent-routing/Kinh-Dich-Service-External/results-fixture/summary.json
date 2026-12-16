@@ -1,0 +1,115 @@
+{
+  "samples": {
+    "train": 11153,
+    "validation": 4416,
+    "test": 4573
+  },
+  "data_mode": "external_csv",
+  "positives": 385,
+  "state_thresholds": {
+    "traffic": 0.5155423483108144,
+    "cpu": 0.6258350450600714,
+    "queue": 0.3769862874404642,
+    "memory": 0.47144353721005805,
+    "dependency": 0.2678800889580748,
+    "retries": 0.14884798395369117
+  },
+  "models": {
+    "latency": {
+      "ap": 0.31181987222906987,
+      "auc": 0.7997779679728102,
+      "false_alert_rate": 0.05897803247373448,
+      "events_detected": 45,
+      "events_eligible": 53,
+      "median_lead_if_detected": 6.0,
+      "cutoff": 194.94577799034568
+    },
+    "raw_logistic": {
+      "ap": 0.6532231941971098,
+      "auc": 0.9132760267430753,
+      "false_alert_rate": 0.05826170009551098,
+      "events_detected": 47,
+      "events_eligible": 53,
+      "median_lead_if_detected": 10.0,
+      "cutoff": 0.19583837278118363,
+      "brier": 0.044958109077039766
+    },
+    "raw_trees": {
+      "ap": 0.6993849102128296,
+      "auc": 0.9434705218372841,
+      "false_alert_rate": 0.05276981852913085,
+      "events_detected": 49,
+      "events_eligible": 53,
+      "median_lead_if_detected": 10.0,
+      "cutoff": 0.23988828542244314,
+      "brier": 0.04234131197242827
+    },
+    "state_trees": {
+      "ap": 0.70180244378548,
+      "auc": 0.9428453590344709,
+      "false_alert_rate": 0.057067812798471826,
+      "events_detected": 49,
+      "events_eligible": 53,
+      "median_lead_if_detected": 10.0,
+      "cutoff": 0.22520201153351843,
+      "brier": 0.042200685942407334
+    },
+    "uniform_markov": {
+      "ap": 0.7036571437120125,
+      "auc": 0.9425315372306776,
+      "false_alert_rate": 0.05635148042024833,
+      "events_detected": 49,
+      "events_eligible": 53,
+      "median_lead_if_detected": 10.0,
+      "cutoff": 0.23243267364590708,
+      "brier": 0.04205720618103231
+    },
+    "one_bit_markov": {
+      "ap": 0.7035881342199533,
+      "auc": 0.9437632568005059,
+      "false_alert_rate": 0.054441260744985676,
+      "events_detected": 49,
+      "events_eligible": 53,
+      "median_lead_if_detected": 10.0,
+      "cutoff": 0.2341402842920924,
+      "brier": 0.04195868171402337
+    }
+  },
+  "paired_ap_intervals": {
+    "raw_trees": [
+      -0.00183039782799895,
+      0.012562139655162742
+    ],
+    "uniform_markov": [
+      -0.007147811236321302,
+      0.007875340881689126
+    ]
+  },
+  "scenarios": {
+    "abrupt": {
+      "latency": 0.17888016855990904,
+      "raw_logistic": 0.3685430237620691,
+      "raw_trees": 0.45804411934846756,
+      "state_trees": 0.4650996814570325,
+      "uniform_markov": 0.46408170948709465,
+      "one_bit_markov": 0.4661675397011004
+    },
+    "concurrent": {
+      "latency": 0.3935181988979169,
+      "raw_logistic": 0.8176098043985688,
+      "raw_trees": 0.8081766223613969,
+      "state_trees": 0.808889303067759,
+      "uniform_markov": 0.8180854678542994,
+      "one_bit_markov": 0.8049334302226667
+    },
+    "gradual": {
+      "latency": 0.4291756446758564,
+      "raw_logistic": 0.8032015107301205,
+      "raw_trees": 0.8262624310834052,
+      "state_trees": 0.8304715786717428,
+      "uniform_markov": 0.83146783421245,
+      "one_bit_markov": 0.8380023995396775
+    }
+  },
+  "passes_pilot": false
+}

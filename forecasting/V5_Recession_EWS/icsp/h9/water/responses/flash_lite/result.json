@@ -1,0 +1,68 @@
+{
+ "by_cond": {
+  "C": {
+   "A_acc": 0.0,
+   "A5_acc": 0.575,
+   "brier": 0.1567759493670886,
+   "AUC_C1": 0.9525641025641025,
+   "mean_abs_dC1_pp": 0.02564102564102564,
+   "D1_agree": 0.8,
+   "corr_C1_p": 0.9999722217118976,
+   "mean_abs_C1_minus_p": 0.0017604658550489979,
+   "msg_chars": 534.525,
+   "n": 80
+  },
+  "F": {
+   "A_acc": 0.953125,
+   "A5_acc": 1.0,
+   "brier": 0.15508249999999998,
+   "AUC_C1": 0.9525,
+   "mean_abs_dC1_pp": 0.050000000000000044,
+   "D1_agree": 1.0,
+   "corr_C1_p": 0.9999697264944107,
+   "mean_abs_C1_minus_p": 0.0017712424687980313,
+   "msg_chars": 612.0,
+   "n": 80
+  },
+  "J": {
+   "A_acc": 0.94375,
+   "A5_acc": 0.6125,
+   "brier": 0.1548175,
+   "AUC_C1": 0.9525,
+   "mean_abs_dC1_pp": 0.0,
+   "D1_agree": 1.0,
+   "corr_C1_p": 0.9999722117923381,
+   "mean_abs_C1_minus_p": 0.001773934092192547,
+   "msg_chars": 777.475,
+   "n": 80
+  },
+  "T1+T2": {
+   "A_acc": 0.7875,
+   "A5_acc": 1.0,
+   "brier": 0.15486784999999997,
+   "AUC_C1": 0.95,
+   "mean_abs_dC1_pp": 0.0,
+   "D1_agree": 1.0,
+   "corr_C1_p": 0.9999782414706819,
+   "mean_abs_C1_minus_p": 0.0014258198174619003,
+   "msg_chars": 537.1,
+   "n": 80
+  }
+ },
+ "criteria": {
+  "1 nhất quán": false,
+  "2 đúng A1–A4": true,
+  "3 đọc cấu trúc A5": true,
+  "4 Brier": true,
+  "5 gọn": true
+ },
+ "pass": false,
+ "criteria_F_vs_C": {
+  "1 nhất quán": false,
+  "2 đúng A1–A4": true,
+  "3 đọc cấu trúc A5": true,
+  "4 Brier": true,
+  "5 gọn": false
+ },
+ "pass_F_vs_C": false
+}

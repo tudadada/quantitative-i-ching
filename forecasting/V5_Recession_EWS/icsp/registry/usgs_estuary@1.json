@@ -1,0 +1,63 @@
+{
+ "registry": "usgs_estuary@1",
+ "subject": "Chất lượng nước cửa sông Hackberry Bay, Louisiana (USGS 073802512, theo giờ)",
+ "note": "1 mạng 5 tầng (ít hơn 6 chỉ số). Ngưỡng theo hiểu biết thủy sinh, cố định 2026-11-29 trước H7. Thứ tự = ưu tiên.",
+ "nets": [
+  {
+   "id": "water",
+   "label": "Chất lượng nước",
+   "axes": [
+    {
+     "id": "do",
+     "label": "Oxy hòa tan",
+     "unit": "mg/L",
+     "direction": "low",
+     "center": 6.0,
+     "scale_low": 1.0,
+     "scale_high": 1.0,
+     "steepness": 3.0
+    },
+    {
+     "id": "temp",
+     "label": "Nhiệt độ nước",
+     "unit": "°C",
+     "direction": "high",
+     "center": 30.0,
+     "scale_low": 2.0,
+     "scale_high": 2.0,
+     "steepness": 3.0
+    },
+    {
+     "id": "cond",
+     "label": "Độ dẫn điện (độ mặn)",
+     "unit": "µS/cm",
+     "direction": "high",
+     "center": 35000.0,
+     "scale_low": 5000.0,
+     "scale_high": 5000.0,
+     "steepness": 3.0
+    },
+    {
+     "id": "ph",
+     "label": "pH",
+     "unit": "",
+     "direction": "low",
+     "center": 7.8,
+     "scale_low": 0.15,
+     "scale_high": 0.15,
+     "steepness": 3.0
+    },
+    {
+     "id": "turb",
+     "label": "Độ đục",
+     "unit": "FNU",
+     "direction": "high",
+     "center": 50.0,
+     "scale_low": 25.0,
+     "scale_high": 25.0,
+     "steepness": 3.0
+    }
+   ]
+  }
+ ]
+}

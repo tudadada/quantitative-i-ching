@@ -1,0 +1,49 @@
+{
+  "n_cases": 400,
+  "correct": {
+    "muc2": 370,
+    "rules": 365
+  },
+  "tool_units_total": {
+    "muc2": 1215.0,
+    "rules": 1352.0
+  },
+  "tool_units_per_correct": {
+    "muc2": 3.2837837837837838,
+    "rules": 3.7041095890410958
+  },
+  "mcnemar": {
+    "muc2_only_correct": 19,
+    "rules_only_correct": 14,
+    "discordant": 33,
+    "exact_two_sided_p": 0.48685024166479707
+  },
+  "bootstrap_accuracy_delta": {
+    "point": 0.0125,
+    "ci95": [
+      -0.015,
+      0.04
+    ]
+  },
+  "bootstrap_mean_tool_units_delta": {
+    "point": -0.3425,
+    "ci95": [
+      -0.485,
+      -0.1975
+    ]
+  },
+  "bootstrap_cost_per_correct_delta": {
+    "point": -0.420325805257312,
+    "ci95": [
+      -0.6224854998206513,
+      -0.21918925770972492
+    ]
+  },
+  "bootstrap_utility_delta": {
+    "point": 0.03305000000000002,
+    "ci95": [
+      0.0029500000000000147,
+      0.06400000000000002
+    ]
+  }
+}

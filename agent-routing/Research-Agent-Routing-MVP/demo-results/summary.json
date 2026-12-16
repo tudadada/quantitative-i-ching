@@ -1,0 +1,18 @@
+{
+  "source": "synthetic_fixture",
+  "llm_calls": 0,
+  "models": {
+    "rules": {
+      "tasks": 400,
+      "correct": 365,
+      "tool_cost": 1352,
+      "cost_per_correct": 3.7041095890410958
+    },
+    "planner": {
+      "tasks": 400,
+      "correct": 370,
+      "tool_cost": 1215,
+      "cost_per_correct": 3.2837837837837838
+    }
+  }
+}

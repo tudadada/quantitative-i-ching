@@ -1,0 +1,104 @@
+{
+ "registry": "skab_pump@2",
+ "subject": "Bơm nước công nghiệp SKAB (8 cảm biến, z so với 100 điểm đầu)",
+ "note": "Kế thừa skab_pump@1 cho ICSP v0.6; bổ sung bảng hành động D1 theo mức p_event cố định (0.25 / 0.60).",
+ "actions": [
+  {"level": 0, "p_max": 0.25, "label": "tiếp tục chạy"},
+  {"level": 1, "p_min": 0.25, "p_max": 0.60, "label": "kiểm tra"},
+  {"level": 2, "p_min": 0.60, "label": "dừng máy"}
+ ],
+ "nets": [
+  {
+   "id": "mech",
+   "label": "Cơ – thủy lực",
+   "axes": [
+    {
+     "id": "acc1",
+     "label": "Rung 1 (Accelerometer1RMS)",
+     "unit": "z",
+     "direction": "abs",
+     "center": 2.0,
+     "scale_low": 1.0,
+     "scale_high": 1.0,
+     "steepness": 3.0
+    },
+    {
+     "id": "acc2",
+     "label": "Rung 2 (Accelerometer2RMS)",
+     "unit": "z",
+     "direction": "abs",
+     "center": 2.0,
+     "scale_low": 1.0,
+     "scale_high": 1.0,
+     "steepness": 3.0
+    },
+    {
+     "id": "pressure",
+     "label": "Áp suất (Pressure)",
+     "unit": "z",
+     "direction": "abs",
+     "center": 2.0,
+     "scale_low": 1.0,
+     "scale_high": 1.0,
+     "steepness": 3.0
+    },
+    {
+     "id": "flow",
+     "label": "Lưu lượng (Volume Flow RateRMS)",
+     "unit": "z",
+     "direction": "abs",
+     "center": 2.0,
+     "scale_low": 1.0,
+     "scale_high": 1.0,
+     "steepness": 3.0
+    }
+   ]
+  },
+  {
+   "id": "elec",
+   "label": "Điện – nhiệt",
+   "axes": [
+    {
+     "id": "current",
+     "label": "Dòng điện (Current)",
+     "unit": "z",
+     "direction": "abs",
+     "center": 2.0,
+     "scale_low": 1.0,
+     "scale_high": 1.0,
+     "steepness": 3.0
+    },
+    {
+     "id": "voltage",
+     "label": "Điện áp (Voltage)",
+     "unit": "z",
+     "direction": "abs",
+     "center": 2.0,
+     "scale_low": 1.0,
+     "scale_high": 1.0,
+     "steepness": 3.0
+    },
+    {
+     "id": "temp",
+     "label": "Nhiệt độ (Temperature)",
+     "unit": "z",
+     "direction": "abs",
+     "center": 2.0,
+     "scale_low": 1.0,
+     "scale_high": 1.0,
+     "steepness": 3.0
+    },
+    {
+     "id": "thermo",
+     "label": "Cặp nhiệt (Thermocouple)",
+     "unit": "z",
+     "direction": "abs",
+     "center": 2.0,
+     "scale_low": 1.0,
+     "scale_high": 1.0,
+     "steepness": 3.0
+    }
+   ]
+  }
+ ]
+}

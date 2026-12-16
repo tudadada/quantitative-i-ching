@@ -1,0 +1,9 @@
+# Protocol fixed before simulation
+
+Task: forecast the first confirmed latency breach in the next ten minutes, while observed p95 latency is below 250 ms. Confirm a breach on the third consecutive minute at or above 250 ms. This is an experimental prediction proxy for a sustained SLO breach.
+
+Use 72 independent 360-minute simulated services, 24 for each of gradual stress, concurrent congestion and abrupt dependency delays. Train on runs 0–39, choose alert cutoffs on runs 40–55, and test on runs 56–71. Each group contains all three scenarios, assigned by run ID modulo 3. Use the frozen seed 621. Exclude the last ten minutes of each run from scored samples.
+
+Six observed inputs are traffic, CPU pressure, backlog, memory pressure, dependency latency and retry pressure. Their binary thresholds are the training-only 75th percentiles. Raw models also have p95 latency and summaries of ten minutes of past observations. Compare the latency heuristic, logistic raw, boosted trees raw, boosted trees plus state history, plus an unrestricted Markov feature, and plus a one-bit Markov feature. A uniform off-diagonal prior controls for the one-bit topology at the same self-loop weight and prior strength. Both augmented Markov models have the same inputs apart from the transition feature. Fit all state tables on training runs only. Fix classifier settings in source.
+
+Primary metric: average precision, compared with the raw boosted tree and the unrestricted Markov feature. Use a paired whole-run bootstrap interval (400 draws, seed 622). Report a separate 5% validation false-alert target for each model and the observed test false-alert rate, detection fraction and lead time. Detection fraction counts each event with an eligible ten-minute warning window once. Also report scenario results. A positive pilot requires a positive lower 95% bootstrap bound against both comparators. Synthetic evidence only. No tuning after opening test results.

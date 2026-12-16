@@ -1,0 +1,68 @@
+{
+ "registry": "usgs_estuary@3",
+ "subject": "Estuary water quality, Hackberry Bay, Louisiana (USGS 073802512, hourly)",
+ "note": "English production schema for ICSP v0.6 (identical thresholds and D1 action table to usgs_estuary@2).",
+ "actions": [
+  {"level": 0, "p_max": 0.25, "label": "routine monitoring"},
+  {"level": 1, "p_min": 0.25, "p_max": 0.60, "label": "increase monitoring frequency / prepare aeration"},
+  {"level": 2, "p_min": 0.60, "label": "urgent hypoxia alert"}
+ ],
+ "nets": [
+  {
+   "id": "water",
+   "label": "Water Quality",
+   "axes": [
+    {
+     "id": "do",
+     "label": "Dissolved Oxygen",
+     "unit": "mg/L",
+     "direction": "low",
+     "center": 6.0,
+     "scale_low": 1.0,
+     "scale_high": 1.0,
+     "steepness": 3.0
+    },
+    {
+     "id": "temp",
+     "label": "Water Temperature",
+     "unit": "degC",
+     "direction": "high",
+     "center": 30.0,
+     "scale_low": 2.0,
+     "scale_high": 2.0,
+     "steepness": 3.0
+    },
+    {
+     "id": "cond",
+     "label": "Specific Conductance (Salinity)",
+     "unit": "uS/cm",
+     "direction": "high",
+     "center": 35000.0,
+     "scale_low": 5000.0,
+     "scale_high": 5000.0,
+     "steepness": 3.0
+    },
+    {
+     "id": "ph",
+     "label": "pH",
+     "unit": "",
+     "direction": "low",
+     "center": 7.8,
+     "scale_low": 0.15,
+     "scale_high": 0.15,
+     "steepness": 3.0
+    },
+    {
+     "id": "turb",
+     "label": "Turbidity",
+     "unit": "FNU",
+     "direction": "high",
+     "center": 50.0,
+     "scale_low": 25.0,
+     "scale_high": 25.0,
+     "steepness": 3.0
+    }
+   ]
+  }
+ ]
+}

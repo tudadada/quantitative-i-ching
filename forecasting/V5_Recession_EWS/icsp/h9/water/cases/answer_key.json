@@ -1,0 +1,693 @@
+{
+ "S01": {
+  "t": 23245,
+  "time": "2026-08-26 13:00:00",
+  "y": 1,
+  "model_prob": 0.7270959795639028,
+  "A1": "có",
+  "A2": "có",
+  "A3": "không",
+  "A4": "không",
+  "A5": "3",
+  "tier1_route": "LLM_DEEP_INSPECT",
+  "tier1_action_band": 2,
+  "tier1_pull_body": true,
+  "tier1_reasons": [
+   "moving_axes:2"
+  ]
+ },
+ "S02": {
+  "t": 12335,
+  "time": "2025-05-28 23:00:00",
+  "y": 0,
+  "model_prob": 0.1711092381571015,
+  "A1": "không",
+  "A2": "có",
+  "A3": "không",
+  "A4": "không",
+  "A5": "1",
+  "tier1_route": "LLM_DEEP_INSPECT",
+  "tier1_action_band": 0,
+  "tier1_pull_body": true,
+  "tier1_reasons": [
+   "moving_axes:1"
+  ]
+ },
+ "S03": {
+  "t": 10929,
+  "time": "2025-03-31 09:00:00",
+  "y": 0,
+  "model_prob": 0.0011419347710556799,
+  "A1": "không",
+  "A2": "không",
+  "A3": "không",
+  "A4": "có",
+  "A5": "1",
+  "tier1_route": "AUTO_ACTION",
+  "tier1_action_band": 0,
+  "tier1_pull_body": false,
+  "tier1_reasons": [
+   "calibrated_clear_signal"
+  ]
+ },
+ "S04": {
+  "t": 14421,
+  "time": "2025-08-23 21:00:00",
+  "y": 1,
+  "model_prob": 0.6051214686400356,
+  "A1": "không",
+  "A2": "có",
+  "A3": "không",
+  "A4": "không",
+  "A5": "1",
+  "tier1_route": "LLM_DEEP_INSPECT",
+  "tier1_action_band": 2,
+  "tier1_pull_body": true,
+  "tier1_reasons": [
+   "borderline_probability"
+  ]
+ },
+ "S05": {
+  "t": 20965,
+  "time": "2026-05-23 13:00:00",
+  "y": 1,
+  "model_prob": 0.07852689839029332,
+  "A1": "có",
+  "A2": "không",
+  "A3": "có",
+  "A4": "không",
+  "A5": "2",
+  "tier1_route": "LLM_DEEP_INSPECT",
+  "tier1_action_band": 0,
+  "tier1_pull_body": true,
+  "tier1_reasons": [
+   "high_flickering:7"
+  ]
+ },
+ "S06": {
+  "t": 18145,
+  "time": "2026-01-26 01:00:00",
+  "y": 0,
+  "model_prob": 3.575711262575334e-05,
+  "A1": "không",
+  "A2": "không",
+  "A3": "không",
+  "A4": "có",
+  "A5": "2",
+  "tier1_route": "AUTO_ACTION",
+  "tier1_action_band": 0,
+  "tier1_pull_body": false,
+  "tier1_reasons": [
+   "calibrated_clear_signal"
+  ]
+ },
+ "S07": {
+  "t": 8899,
+  "time": "2025-01-05 19:00:00",
+  "y": 0,
+  "model_prob": 0.00018178014338199338,
+  "A1": "không",
+  "A2": "không",
+  "A3": "không",
+  "A4": "không",
+  "A5": "0",
+  "tier1_route": "PASS",
+  "tier1_action_band": 0,
+  "tier1_pull_body": false,
+  "tier1_reasons": [
+   "all_safe_no_moving"
+  ]
+ },
+ "S08": {
+  "t": 21459,
+  "time": "2026-06-13 03:00:00",
+  "y": 1,
+  "model_prob": 0.8083379071891447,
+  "A1": "có",
+  "A2": "có",
+  "A3": "không",
+  "A4": "không",
+  "A5": "2",
+  "tier1_route": "LLM_DEEP_INSPECT",
+  "tier1_action_band": 2,
+  "tier1_pull_body": true,
+  "tier1_reasons": [
+   "moving_axes:1"
+  ]
+ },
+ "S09": {
+  "t": 20715,
+  "time": "2026-05-13 03:00:00",
+  "y": 0,
+  "model_prob": 0.1979877242048342,
+  "A1": "không",
+  "A2": "không",
+  "A3": "không",
+  "A4": "không",
+  "A5": "0",
+  "tier1_route": "LLM_DEEP_INSPECT",
+  "tier1_action_band": 0,
+  "tier1_pull_body": true,
+  "tier1_reasons": [
+   "high_flickering:4"
+  ]
+ },
+ "S10": {
+  "t": 24911,
+  "time": "2026-11-03 23:00:00",
+  "y": 0,
+  "model_prob": 0.006011654333232621,
+  "A1": "không",
+  "A2": "không",
+  "A3": "không",
+  "A4": "không",
+  "A5": "1",
+  "tier1_route": "AUTO_ACTION",
+  "tier1_action_band": 0,
+  "tier1_pull_body": false,
+  "tier1_reasons": [
+   "calibrated_clear_signal"
+  ]
+ },
+ "S11": {
+  "t": 17116,
+  "time": "2025-12-14 04:00:00",
+  "y": 0,
+  "model_prob": 5.2488715160871925e-05,
+  "A1": "không",
+  "A2": "không",
+  "A3": "không",
+  "A4": "không",
+  "A5": "0",
+  "tier1_route": "PASS",
+  "tier1_action_band": 0,
+  "tier1_pull_body": false,
+  "tier1_reasons": [
+   "all_safe_no_moving"
+  ]
+ },
+ "S12": {
+  "t": 21471,
+  "time": "2026-06-13 15:00:00",
+  "y": 1,
+  "model_prob": 0.616130856682685,
+  "A1": "có",
+  "A2": "có",
+  "A3": "không",
+  "A4": "không",
+  "A5": "2",
+  "tier1_route": "LLM_DEEP_INSPECT",
+  "tier1_action_band": 2,
+  "tier1_pull_body": true,
+  "tier1_reasons": [
+   "borderline_probability"
+  ]
+ },
+ "S13": {
+  "t": 21414,
+  "time": "2026-06-11 06:00:00",
+  "y": 1,
+  "model_prob": 0.6109655046349881,
+  "A1": "không",
+  "A2": "không",
+  "A3": "không",
+  "A4": "không",
+  "A5": "0",
+  "tier1_route": "LLM_DEEP_INSPECT",
+  "tier1_action_band": 2,
+  "tier1_pull_body": true,
+  "tier1_reasons": [
+   "moving_axes:2",
+   "borderline_probability",
+   "conflict_high_model_zero_danger"
+  ]
+ },
+ "S14": {
+  "t": 15205,
+  "time": "2025-09-25 13:00:00",
+  "y": 1,
+  "model_prob": 0.1680362025281547,
+  "A1": "có",
+  "A2": "không",
+  "A3": "không",
+  "A4": "không",
+  "A5": "1",
+  "tier1_route": "LLM_DEEP_INSPECT",
+  "tier1_action_band": 0,
+  "tier1_pull_body": true,
+  "tier1_reasons": [
+   "high_flickering:4"
+  ]
+ },
+ "S15": {
+  "t": 19789,
+  "time": "2026-04-04 13:00:00",
+  "y": 0,
+  "model_prob": 3.0422463627344752e-05,
+  "A1": "không",
+  "A2": "không",
+  "A3": "không",
+  "A4": "có",
+  "A5": "2",
+  "tier1_route": "LLM_DEEP_INSPECT",
+  "tier1_action_band": 0,
+  "tier1_pull_body": true,
+  "tier1_reasons": [
+   "moving_axes:1"
+  ]
+ },
+ "S16": {
+  "t": 23073,
+  "time": "2026-08-19 09:00:00",
+  "y": 1,
+  "model_prob": 0.29269154599766756,
+  "A1": "có",
+  "A2": "có",
+  "A3": "không",
+  "A4": "không",
+  "A5": "3",
+  "tier1_route": "LLM_DEEP_INSPECT",
+  "tier1_action_band": 1,
+  "tier1_pull_body": true,
+  "tier1_reasons": [
+   "moving_axes:1",
+   "borderline_probability"
+  ]
+ },
+ "S17": {
+  "t": 12367,
+  "time": "2025-05-30 07:00:00",
+  "y": 1,
+  "model_prob": 0.2926004747870093,
+  "A1": "không",
+  "A2": "không",
+  "A3": "không",
+  "A4": "không",
+  "A5": "0",
+  "tier1_route": "LLM_DEEP_INSPECT",
+  "tier1_action_band": 1,
+  "tier1_pull_body": true,
+  "tier1_reasons": [
+   "moving_axes:1",
+   "borderline_probability"
+  ]
+ },
+ "S18": {
+  "t": 15221,
+  "time": "2025-09-26 05:00:00",
+  "y": 1,
+  "model_prob": 0.7444732143769179,
+  "A1": "có",
+  "A2": "không",
+  "A3": "không",
+  "A4": "không",
+  "A5": "1",
+  "tier1_route": "LLM_DEEP_INSPECT",
+  "tier1_action_band": 2,
+  "tier1_pull_body": true,
+  "tier1_reasons": [
+   "moving_axes:1"
+  ]
+ },
+ "S19": {
+  "t": 18598,
+  "time": "2026-02-13 22:00:00",
+  "y": 0,
+  "model_prob": 0.00022987282885256308,
+  "A1": "không",
+  "A2": "không",
+  "A3": "không",
+  "A4": "không",
+  "A5": "1",
+  "tier1_route": "AUTO_ACTION",
+  "tier1_action_band": 0,
+  "tier1_pull_body": false,
+  "tier1_reasons": [
+   "calibrated_clear_signal"
+  ]
+ },
+ "S20": {
+  "t": 23284,
+  "time": "2026-08-28 04:00:00",
+  "y": 1,
+  "model_prob": 0.8457398832370062,
+  "A1": "có",
+  "A2": "có",
+  "A3": "không",
+  "A4": "không",
+  "A5": "2",
+  "tier1_route": "LLM_DEEP_INSPECT",
+  "tier1_action_band": 2,
+  "tier1_pull_body": true,
+  "tier1_reasons": [
+   "moving_axes:1",
+   "high_flickering:5"
+  ]
+ },
+ "S21": {
+  "t": 23115,
+  "time": "2026-08-21 03:00:00",
+  "y": 1,
+  "model_prob": 0.519985141350322,
+  "A1": "không",
+  "A2": "có",
+  "A3": "không",
+  "A4": "không",
+  "A5": "1",
+  "tier1_route": "AUTO_ACTION",
+  "tier1_action_band": 1,
+  "tier1_pull_body": false,
+  "tier1_reasons": [
+   "calibrated_clear_signal"
+  ]
+ },
+ "S22": {
+  "t": 9199,
+  "time": "2025-01-18 07:00:00",
+  "y": 0,
+  "model_prob": 1.6345546108905073e-05,
+  "A1": "không",
+  "A2": "không",
+  "A3": "không",
+  "A4": "không",
+  "A5": "0",
+  "tier1_route": "PASS",
+  "tier1_action_band": 0,
+  "tier1_pull_body": false,
+  "tier1_reasons": [
+   "all_safe_no_moving"
+  ]
+ },
+ "S23": {
+  "t": 20820,
+  "time": "2026-05-17 12:00:00",
+  "y": 0,
+  "model_prob": 0.01712395745200157,
+  "A1": "không",
+  "A2": "không",
+  "A3": "không",
+  "A4": "không",
+  "A5": "0",
+  "tier1_route": "PASS",
+  "tier1_action_band": 0,
+  "tier1_pull_body": false,
+  "tier1_reasons": [
+   "all_safe_no_moving"
+  ]
+ },
+ "S24": {
+  "t": 25347,
+  "time": "2026-11-22 03:00:00",
+  "y": 0,
+  "model_prob": 0.010274319581028056,
+  "A1": "không",
+  "A2": "không",
+  "A3": "không",
+  "A4": "không",
+  "A5": "1",
+  "tier1_route": "AUTO_ACTION",
+  "tier1_action_band": 0,
+  "tier1_pull_body": false,
+  "tier1_reasons": [
+   "calibrated_clear_signal"
+  ]
+ },
+ "S25": {
+  "t": 25364,
+  "time": "2026-11-22 20:00:00",
+  "y": 1,
+  "model_prob": 0.0004023164908448979,
+  "A1": "không",
+  "A2": "không",
+  "A3": "không",
+  "A4": "không",
+  "A5": "1",
+  "tier1_route": "AUTO_ACTION",
+  "tier1_action_band": 0,
+  "tier1_pull_body": false,
+  "tier1_reasons": [
+   "calibrated_clear_signal"
+  ]
+ },
+ "S26": {
+  "t": 21508,
+  "time": "2026-06-15 04:00:00",
+  "y": 1,
+  "model_prob": 0.7799388415880842,
+  "A1": "có",
+  "A2": "có",
+  "A3": "không",
+  "A4": "không",
+  "A5": "2",
+  "tier1_route": "LLM_DEEP_INSPECT",
+  "tier1_action_band": 2,
+  "tier1_pull_body": true,
+  "tier1_reasons": [
+   "moving_axes:1",
+   "high_flickering:4"
+  ]
+ },
+ "S27": {
+  "t": 23265,
+  "time": "2026-08-27 09:00:00",
+  "y": 1,
+  "model_prob": 0.7292553703702989,
+  "A1": "có",
+  "A2": "có",
+  "A3": "không",
+  "A4": "không",
+  "A5": "2",
+  "tier1_route": "AUTO_ACTION",
+  "tier1_action_band": 2,
+  "tier1_pull_body": false,
+  "tier1_reasons": [
+   "calibrated_clear_signal"
+  ]
+ },
+ "S28": {
+  "t": 22976,
+  "time": "2026-08-15 08:00:00",
+  "y": 1,
+  "model_prob": 0.3649150193973152,
+  "A1": "có",
+  "A2": "có",
+  "A3": "không",
+  "A4": "không",
+  "A5": "2",
+  "tier1_route": "LLM_DEEP_INSPECT",
+  "tier1_action_band": 1,
+  "tier1_pull_body": true,
+  "tier1_reasons": [
+   "moving_axes:2"
+  ]
+ },
+ "S29": {
+  "t": 17780,
+  "time": "2026-01-10 20:00:00",
+  "y": 0,
+  "model_prob": 0.005209599186557256,
+  "A1": "không",
+  "A2": "không",
+  "A3": "không",
+  "A4": "không",
+  "A5": "1",
+  "tier1_route": "AUTO_ACTION",
+  "tier1_action_band": 0,
+  "tier1_pull_body": false,
+  "tier1_reasons": [
+   "calibrated_clear_signal"
+  ]
+ },
+ "S30": {
+  "t": 21618,
+  "time": "2026-06-19 18:00:00",
+  "y": 1,
+  "model_prob": 0.6958774137466337,
+  "A1": "có",
+  "A2": "không",
+  "A3": "không",
+  "A4": "không",
+  "A5": "1",
+  "tier1_route": "LLM_DEEP_INSPECT",
+  "tier1_action_band": 2,
+  "tier1_pull_body": true,
+  "tier1_reasons": [
+   "moving_axes:1"
+  ]
+ },
+ "S31": {
+  "t": 10453,
+  "time": "2025-03-11 13:00:00",
+  "y": 0,
+  "model_prob": 1.83938905055896e-06,
+  "A1": "không",
+  "A2": "không",
+  "A3": "không",
+  "A4": "có",
+  "A5": "1",
+  "tier1_route": "AUTO_ACTION",
+  "tier1_action_band": 0,
+  "tier1_pull_body": false,
+  "tier1_reasons": [
+   "calibrated_clear_signal"
+  ]
+ },
+ "S32": {
+  "t": 11745,
+  "time": "2025-05-04 09:00:00",
+  "y": 0,
+  "model_prob": 0.00325712319964742,
+  "A1": "không",
+  "A2": "không",
+  "A3": "có",
+  "A4": "có",
+  "A5": "2",
+  "tier1_route": "LLM_DEEP_INSPECT",
+  "tier1_action_band": 0,
+  "tier1_pull_body": true,
+  "tier1_reasons": [
+   "moving_axes:1"
+  ]
+ },
+ "S33": {
+  "t": 18829,
+  "time": "2026-02-23 13:00:00",
+  "y": 0,
+  "model_prob": 7.735192628953918e-07,
+  "A1": "không",
+  "A2": "không",
+  "A3": "không",
+  "A4": "có",
+  "A5": "1",
+  "tier1_route": "AUTO_ACTION",
+  "tier1_action_band": 0,
+  "tier1_pull_body": false,
+  "tier1_reasons": [
+   "calibrated_clear_signal"
+  ]
+ },
+ "S34": {
+  "t": 17391,
+  "time": "2025-12-25 15:00:00",
+  "y": 0,
+  "model_prob": 0.0005628668367032554,
+  "A1": "không",
+  "A2": "không",
+  "A3": "không",
+  "A4": "không",
+  "A5": "0",
+  "tier1_route": "PASS",
+  "tier1_action_band": 0,
+  "tier1_pull_body": false,
+  "tier1_reasons": [
+   "all_safe_no_moving"
+  ]
+ },
+ "S35": {
+  "t": 18163,
+  "time": "2026-01-26 19:00:00",
+  "y": 0,
+  "model_prob": 5.6722533059982026e-09,
+  "A1": "không",
+  "A2": "không",
+  "A3": "không",
+  "A4": "có",
+  "A5": "1",
+  "tier1_route": "AUTO_ACTION",
+  "tier1_action_band": 0,
+  "tier1_pull_body": false,
+  "tier1_reasons": [
+   "calibrated_clear_signal"
+  ]
+ },
+ "S36": {
+  "t": 20487,
+  "time": "2026-05-03 15:00:00",
+  "y": 0,
+  "model_prob": 0.00011288421547590121,
+  "A1": "không",
+  "A2": "không",
+  "A3": "không",
+  "A4": "có",
+  "A5": "1",
+  "tier1_route": "LLM_DEEP_INSPECT",
+  "tier1_action_band": 0,
+  "tier1_pull_body": true,
+  "tier1_reasons": [
+   "moving_axes:1",
+   "high_flickering:4"
+  ]
+ },
+ "S37": {
+  "t": 11888,
+  "time": "2025-05-10 08:00:00",
+  "y": 0,
+  "model_prob": 0.03089705882567073,
+  "A1": "không",
+  "A2": "không",
+  "A3": "không",
+  "A4": "không",
+  "A5": "0",
+  "tier1_route": "LLM_DEEP_INSPECT",
+  "tier1_action_band": 0,
+  "tier1_pull_body": true,
+  "tier1_reasons": [
+   "moving_axes:1",
+   "high_flickering:6"
+  ]
+ },
+ "S38": {
+  "t": 20990,
+  "time": "2026-05-24 14:00:00",
+  "y": 1,
+  "model_prob": 0.1389917321912678,
+  "A1": "có",
+  "A2": "không",
+  "A3": "có",
+  "A4": "không",
+  "A5": "2",
+  "tier1_route": "AUTO_ACTION",
+  "tier1_action_band": 0,
+  "tier1_pull_body": false,
+  "tier1_reasons": [
+   "calibrated_clear_signal"
+  ]
+ },
+ "S39": {
+  "t": 21513,
+  "time": "2026-06-15 09:00:00",
+  "y": 1,
+  "model_prob": 0.5749773156669041,
+  "A1": "có",
+  "A2": "có",
+  "A3": "không",
+  "A4": "không",
+  "A5": "2",
+  "tier1_route": "LLM_DEEP_INSPECT",
+  "tier1_action_band": 1,
+  "tier1_pull_body": true,
+  "tier1_reasons": [
+   "moving_axes:1",
+   "borderline_probability",
+   "high_flickering:4"
+  ]
+ },
+ "S40": {
+  "t": 23170,
+  "time": "2026-08-23 10:00:00",
+  "y": 1,
+  "model_prob": 0.5811825621419412,
+  "A1": "có",
+  "A2": "có",
+  "A3": "không",
+  "A4": "không",
+  "A5": "3",
+  "tier1_route": "LLM_DEEP_INSPECT",
+  "tier1_action_band": 1,
+  "tier1_pull_body": true,
+  "tier1_reasons": [
+   "borderline_probability",
+   "high_flickering:4"
+  ]
+ }
+}

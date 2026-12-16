@@ -1,0 +1,147 @@
+{
+  "pooled": {
+    "rules": {
+      "tasks": 1200,
+      "correct": 1028,
+      "accuracy": 0.8566666666666667,
+      "mean_cost": 3.7333333333333334,
+      "cost_per_correct": 4.357976653696498
+    },
+    "one_step": {
+      "tasks": 1200,
+      "correct": 915,
+      "accuracy": 0.7625,
+      "mean_cost": 1.8941666666666668,
+      "cost_per_correct": 2.484153005464481
+    },
+    "multi_step": {
+      "tasks": 1200,
+      "correct": 1100,
+      "accuracy": 0.9166666666666666,
+      "mean_cost": 3.1425,
+      "cost_per_correct": 3.428181818181818
+    }
+  },
+  "scenarios": {
+    "baseline": {
+      "rules": {
+        "tasks": 400,
+        "correct": 365,
+        "accuracy": 0.9125,
+        "mean_cost": 3.38,
+        "cost_per_correct": 3.7041095890410958
+      },
+      "one_step": {
+        "tasks": 400,
+        "correct": 325,
+        "accuracy": 0.8125,
+        "mean_cost": 2.185,
+        "cost_per_correct": 2.689230769230769
+      },
+      "multi_step": {
+        "tasks": 400,
+        "correct": 370,
+        "accuracy": 0.925,
+        "mean_cost": 3.0375,
+        "cost_per_correct": 3.2837837837837838
+      }
+    },
+    "tool_disruption": {
+      "rules": {
+        "tasks": 400,
+        "correct": 332,
+        "accuracy": 0.83,
+        "mean_cost": 3.8825,
+        "cost_per_correct": 4.677710843373494
+      },
+      "one_step": {
+        "tasks": 400,
+        "correct": 257,
+        "accuracy": 0.6425,
+        "mean_cost": 1.2425,
+        "cost_per_correct": 1.933852140077821
+      },
+      "multi_step": {
+        "tasks": 400,
+        "correct": 363,
+        "accuracy": 0.9075,
+        "mean_cost": 3.3675,
+        "cost_per_correct": 3.7107438016528924
+      }
+    },
+    "weak_sources": {
+      "rules": {
+        "tasks": 400,
+        "correct": 331,
+        "accuracy": 0.8275,
+        "mean_cost": 3.9375,
+        "cost_per_correct": 4.758308157099698
+      },
+      "one_step": {
+        "tasks": 400,
+        "correct": 333,
+        "accuracy": 0.8325,
+        "mean_cost": 2.255,
+        "cost_per_correct": 2.7087087087087087
+      },
+      "multi_step": {
+        "tasks": 400,
+        "correct": 367,
+        "accuracy": 0.9175,
+        "mean_cost": 3.0225,
+        "cost_per_correct": 3.2942779291553133
+      }
+    }
+  },
+  "paired_multi_step_minus": {
+    "one_step": {
+      "action_path_disagreements": 403,
+      "accuracy": {
+        "delta": 0.15416666666666667,
+        "ci95": [
+          0.13333333333333333,
+          0.17335416666666656
+        ]
+      },
+      "cost": {
+        "delta": 1.2483333333333333,
+        "ci95": [
+          1.1466666666666667,
+          1.3491666666666664
+        ]
+      },
+      "utility": {
+        "delta": 0.07926666666666642,
+        "ci95": [
+          0.06139833333333342,
+          0.09700000000000007
+        ]
+      }
+    },
+    "rules": {
+      "action_path_disagreements": 1200,
+      "accuracy": {
+        "delta": 0.06,
+        "ci95": [
+          0.04164583333333333,
+          0.07916666666666666
+        ]
+      },
+      "cost": {
+        "delta": -0.5908333333333333,
+        "ci95": [
+          -0.6658541666666667,
+          -0.5116666666666667
+        ]
+      },
+      "utility": {
+        "delta": 0.09545000000000076,
+        "ci95": [
+          0.07496458333333335,
+          0.1160191666666668
+        ]
+      }
+    }
+  },
+  "supports_incremental_planning": true
+}

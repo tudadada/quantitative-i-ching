@@ -1,0 +1,142 @@
+{
+  "2": {
+    "Mức 2": {
+      "correct": 3,
+      "max_gold_rank_solved": 2,
+      "tokens_per_correct": 926.7,
+      "tool_units_per_correct": 13.0,
+      "mean_model_calls": 1.0,
+      "solved": [
+        "e1-ho-so",
+        "e2-ma-tram",
+        "e3-nguong-canh-bao"
+      ]
+    },
+    "Luật cố định": {
+      "correct": 3,
+      "max_gold_rank_solved": 2,
+      "tokens_per_correct": 926.7,
+      "tool_units_per_correct": 13.0,
+      "mean_model_calls": 1.0,
+      "solved": [
+        "e1-ho-so",
+        "e2-ma-tram",
+        "e3-nguong-canh-bao"
+      ]
+    }
+  },
+  "3": {
+    "Mức 2": {
+      "correct": 6,
+      "max_gold_rank_solved": 3,
+      "tokens_per_correct": 526.7,
+      "tool_units_per_correct": 9.667,
+      "mean_model_calls": 1.0,
+      "solved": [
+        "e1-ho-so",
+        "e2-ma-tram",
+        "e3-nguong-canh-bao",
+        "e4-ten-to-truong",
+        "e5-chu-ky",
+        "e6-so-hieu-xe"
+      ]
+    },
+    "Luật cố định": {
+      "correct": 6,
+      "max_gold_rank_solved": 3,
+      "tokens_per_correct": 520.0,
+      "tool_units_per_correct": 9.333,
+      "mean_model_calls": 1.0,
+      "solved": [
+        "e1-ho-so",
+        "e2-ma-tram",
+        "e3-nguong-canh-bao",
+        "e4-ten-to-truong",
+        "e5-chu-ky",
+        "e6-so-hieu-xe"
+      ]
+    }
+  },
+  "4": {
+    "Mức 2": {
+      "correct": 9,
+      "max_gold_rank_solved": 4,
+      "tokens_per_correct": 644.4,
+      "tool_units_per_correct": 7.889,
+      "mean_model_calls": 1.85,
+      "solved": [
+        "b1-dung-luong",
+        "b2-so-diem-do",
+        "b3-nhiet-do-nguong",
+        "e1-ho-so",
+        "e2-ma-tram",
+        "e3-nguong-canh-bao",
+        "e4-ten-to-truong",
+        "e5-chu-ky",
+        "e6-so-hieu-xe"
+      ]
+    },
+    "Luật cố định": {
+      "correct": 9,
+      "max_gold_rank_solved": 4,
+      "tokens_per_correct": 377.8,
+      "tool_units_per_correct": 7.778,
+      "mean_model_calls": 1.0,
+      "solved": [
+        "b1-dung-luong",
+        "b2-so-diem-do",
+        "b3-nhiet-do-nguong",
+        "e1-ho-so",
+        "e2-ma-tram",
+        "e3-nguong-canh-bao",
+        "e4-ten-to-truong",
+        "e5-chu-ky",
+        "e6-so-hieu-xe"
+      ]
+    }
+  },
+  "5": {
+    "Mức 2": {
+      "correct": 12,
+      "max_gold_rank_solved": 5,
+      "tokens_per_correct": 501.7,
+      "tool_units_per_correct": 7.083,
+      "mean_model_calls": 1.85,
+      "solved": [
+        "b1-dung-luong",
+        "b2-so-diem-do",
+        "b3-nhiet-do-nguong",
+        "b4-thoi-han-luu",
+        "b5-ma-phien-ban",
+        "b6-so-ca-truc",
+        "e1-ho-so",
+        "e2-ma-tram",
+        "e3-nguong-canh-bao",
+        "e4-ten-to-truong",
+        "e5-chu-ky",
+        "e6-so-hieu-xe"
+      ]
+    },
+    "Luật cố định": {
+      "correct": 12,
+      "max_gold_rank_solved": 5,
+      "tokens_per_correct": 301.7,
+      "tool_units_per_correct": 6.75,
+      "mean_model_calls": 1.0,
+      "solved": [
+        "b1-dung-luong",
+        "b2-so-diem-do",
+        "b3-nhiet-do-nguong",
+        "b4-thoi-han-luu",
+        "b5-ma-phien-ban",
+        "b6-so-ca-truc",
+        "e1-ho-so",
+        "e2-ma-tram",
+        "e3-nguong-canh-bao",
+        "e4-ten-to-truong",
+        "e5-chu-ky",
+        "e6-so-hieu-xe"
+      ]
+    }
+  }
+}

@@ -1,0 +1,5 @@
+recession_start,B1_YieldCurve,B3_EMA_Logit,B4_HistGB,B5_ClassicEWS,M1_HexOnly,M2_YC_plus_Hex,B2_Sahm,M0_HexPressure
+1990-08,7,0,7,0,7,7,0,0
+2001-04,12,10,12,12,10,12,0,0
+2008-01,12,12,0,0,12,12,0,0
+2020-03,0,12,0,4,0,6,0,0
