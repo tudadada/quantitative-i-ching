@@ -96,6 +96,6 @@ Lean 4.19.0 confirms that the V6 software **implements the specification it clai
 
 ### Licence
 
-Code: Apache-2.0 (`LICENSE`). Documentation and research reports: CC BY 4.0 (`LICENSE-DOCS`). Third-party data is not redistributed here; see `data/README.md`.
+Code: Apache-2.0 (`LICENSE`). Documentation and research reports: CC BY 4.0 (`LICENSES/CC-BY-4.0.txt`). Third-party data is not redistributed here; see `data/README.md`.
 
 Xem thêm / See also: [NOTICE-AGENTS.md](NOTICE-AGENTS.md), [data/README.md](data/README.md)
